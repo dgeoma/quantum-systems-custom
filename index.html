@@ -5,8 +5,8 @@
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Quantum Systems Custom · Installiamo libertà al livello più alto</title>
-<meta name="description" content="Il software fa quello che dici tu. Progettazione Software Strategica: analisi di fattibilità sui sistemi che hai già, requisiti scritti, Scope of Work firmato e manuale di costruzione. 5.000 euro + IVA.">
+<title>Quantum Systems Custom · Installiamo libertà attraverso sistemi intelligenti</title>
+<meta name="description" content="Consulenze, formazione AI e sistemi installati per te. Si parte da un'Analisi: dove perdi tempo e clienti, e cosa conviene fare. Marketing Genius · Quantum Systems Custom.">
 <meta name="robots" content="index,follow">
 <style>
 /* ══════════════════════════════════════════════════════════
@@ -95,7 +95,8 @@ b,strong{font-weight:600;color:#fff}
 .proof>div:last-child{border-right:0}
 .proof b{display:block;font-family:var(--serif);font-weight:600;font-size:20px;line-height:1.24;
   color:var(--ink);letter-spacing:-.005em;margin-bottom:10px}
-@media(max-width:820px){.proof{grid-template-columns:1fr}
+.proof-2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:820px){.proof,.proof-2{grid-template-columns:1fr}
   .proof>div{border-right:0;border-bottom:1px solid var(--line-soft)}
   .proof>div:last-child{border-bottom:0}}
 
@@ -217,225 +218,493 @@ footer{padding:54px 0;border-top:1px solid var(--line-soft);color:var(--ink-fain
   .cone-step b{display:block;font-family:var(--sans);font-size:15px;font-weight:600;color:var(--ink)}
   .cone-step .sm{display:block;margin-top:2px}
 }
+/* servizi + fatturato nascosto */
+.svc .card{display:flex;flex-direction:column}
+.ill{width:100%;max-width:200px;height:auto;color:var(--gold);display:block;margin-bottom:6px}
+ol.flow{list-style:none;display:flex;gap:6px;margin-top:22px;counter-reset:f}
+ol.flow li{flex:1;counter-increment:f;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--ink);text-align:center;padding:9px 4px;border:1px solid var(--line);position:relative}
+ol.flow li:before{content:counter(f);display:block;font-family:var(--serif);font-size:18px;color:var(--gold);letter-spacing:0;margin-bottom:2px}
+ol.flow li:last-child{background:rgba(198,161,91,.10)}
+.levels{display:grid;gap:8px;margin-top:22px}
+.levels span{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-dim);
+  display:grid;grid-template-columns:1fr;gap:4px}
+.levels i{display:block;height:6px;background:linear-gradient(90deg,var(--gold-lo),var(--gold-hi));order:2}
+.qfn .card{padding:28px 24px;display:flex;flex-direction:column}
+.qfn .card h3{font-size:21px}
+.qfn .res{margin-top:auto;padding-top:16px;font-size:14px;color:var(--gold);border-top:1px solid var(--line-soft)}
+.qfn .card p.dim{margin-bottom:14px}
+.qfn-cta{border:1px solid var(--line)!important;background:linear-gradient(180deg,rgba(198,161,91,.10),rgba(198,161,91,.02))!important;justify-content:center}
+.qfn-cta .btn{align-self:flex-start}
+/* ═══ v2 23/11: grafici nuovi ═══ */
+.cta-mid{margin-top:44px;text-align:center}
+.cta-mid .sm{margin-top:12px}
+/* costo di restare così */
+.costbar{margin-top:44px;border:1px solid var(--line-soft);background:rgba(0,0,0,.35);padding:30px 28px}
+.costbar .bar{display:flex;height:46px;margin-top:20px;border:1px solid var(--line)}
+.costbar .bar span{display:block;height:100%}
+.costbar .legend{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:18px}
+.costbar .legend div{font-size:14px;color:var(--ink-dim);line-height:1.4}
+.costbar .legend b{display:block;font-family:var(--serif);font-size:22px;color:var(--ink);font-weight:600}
+.costbar .legend i{display:inline-block;width:10px;height:10px;margin-right:6px}
+.costbar .tot{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.costbar .tot b{font-family:var(--serif);font-size:clamp(30px,4vw,44px);color:var(--gold);font-weight:600;line-height:1}
+@media(max-width:760px){.costbar .legend{grid-template-columns:1fr 1fr}.costbar .tot>div:last-child{text-align:left!important}}
+/* analisi: 3 passi */
+.steps3{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:stretch;gap:0;margin-top:44px}
+.steps3 .s{border:1px solid var(--line);padding:24px 22px;background:rgba(237,232,222,.028)}
+.steps3 .s .k{font-family:var(--serif);font-size:34px;color:var(--gold);line-height:1}
+.steps3 .s h3{font-size:21px;margin-top:10px}
+.steps3 .s .t{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-top:6px}
+.steps3 .s p{font-size:15px;color:var(--ink-dim);margin-top:8px;line-height:1.5}
+.steps3 .ar{align-self:center;width:34px;height:1px;background:var(--gold);position:relative}
+.steps3 .ar:after{content:"";position:absolute;right:-1px;top:-4px;border:4px solid transparent;border-left:6px solid var(--gold)}
+@media(max-width:820px){.steps3{grid-template-columns:1fr}.steps3 .ar{width:1px;height:22px;justify-self:center}
+  .steps3 .ar:after{right:-4px;top:auto;bottom:-6px;border:4px solid transparent;border-top:6px solid var(--gold)}}
+/* finto report */
+.report{border:1px solid var(--line);background:#F3EFE6;color:#1d1b18;padding:30px 30px 26px;position:relative;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.report:before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,#A8843F,#E8D08A,#A8843F)}
+.report .rh{display:flex;justify-content:space-between;gap:12px;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#8A6A32}
+.report h4{font-family:var(--serif);font-size:24px;font-weight:600;margin-top:10px;line-height:1.15}
+.report .lab{font-size:10.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#8A6A32;margin-top:20px}
+.report .diag{display:flex;justify-content:space-between;gap:14px;align-items:baseline;border-bottom:1px solid #d9d1c0;padding:8px 0 12px}
+.report .diag p{font-size:14.5px;line-height:1.45;color:#3a352d}
+.report .diag b{font-family:var(--serif);font-size:26px;color:#7a2e1f;white-space:nowrap;font-weight:600}
+.report table{width:100%;border-collapse:collapse;margin-top:6px;font-size:13.5px}
+.report th{text-align:left;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#7b7366;padding:6px 8px 6px 0;font-weight:700}
+.report td{padding:8px 8px 8px 0;border-top:1px solid #e2dbcc;vertical-align:top;color:#2c2924}
+.report td.gain{color:#4d5a2a;font-weight:700;white-space:nowrap}
+.report td.bef{color:#8b3a2a}
+.report .plan{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.report .plan div{background:#e9e2d2;padding:10px 10px;font-size:12.5px;line-height:1.35;color:#3a352d}
+.report .plan b{display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#8A6A32;margin-bottom:3px}
+.report .stamp{margin-top:18px;font-size:11px;color:#8b8373;font-style:italic}
+@media(max-width:520px){.report{padding:24px 18px}.report table{font-size:12.5px}.report .plan{grid-template-columns:1fr}}
+.rep-split{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;margin-top:56px}
+@media(max-width:900px){.rep-split{grid-template-columns:1fr;gap:32px}}
+/* bivio */
+.bivio{width:100%;height:auto;display:block;margin:34px auto 0}
+.bivio-narrow{display:none}
+@media(max-width:700px){.bivio{display:none}.bivio-narrow{display:block;margin-top:26px;text-align:center;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700}}
+/* percorso cliente */
+.journey{list-style:none;display:grid;grid-template-columns:repeat(7,1fr);gap:0;margin-top:52px;position:relative}
+.journey:before{content:"";position:absolute;left:7%;right:7%;top:22px;height:1px;background:linear-gradient(90deg,var(--gold-lo),var(--gold),var(--gold-lo))}
+.journey li{position:relative;padding:0 8px;text-align:center}
+.journey .dot{width:44px;height:44px;border-radius:50%;margin:0 auto;border:1px solid var(--gold);background:#0B0B0C;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:19px;color:var(--gold);position:relative;z-index:1}
+.journey .st{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint);margin-top:14px}
+.journey .leak{font-size:13.5px;color:var(--ink-dim);margin-top:6px;line-height:1.4;min-height:57px}
+.journey .sys{margin-top:10px;border-top:1px solid var(--line);padding-top:10px;font-family:var(--serif);font-size:17px;color:var(--ink);line-height:1.2}
+.journey .sys small{display:block;font-family:var(--sans);font-size:13px;color:var(--gold);margin-top:6px;line-height:1.35}
+@media(max-width:960px){.journey{grid-template-columns:1fr;gap:0;margin-top:36px}
+  .journey:before{left:21px;right:auto;top:10px;bottom:10px;width:1px;height:auto;background:linear-gradient(180deg,var(--gold-lo),var(--gold),var(--gold-lo))}
+  .journey li{display:grid;grid-template-columns:44px 1fr;gap:16px;text-align:left;padding:0 0 24px}
+  .journey .dot{margin:0}.journey .st{margin-top:0}.journey .leak{min-height:0}}
+.journey-note{margin-top:34px;display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap;border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(198,161,91,.10),rgba(198,161,91,.02));padding:22px 26px}
+.journey-note p{font-size:15px;color:var(--ink-dim);max-width:640px}
+/* prima / dopo */
+.pd{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:44px}
+.pd .box{border:1px solid var(--line-soft);background:rgba(0,0,0,.35);padding:22px 20px 18px}
+.pd .box.after{border-color:var(--line)}
+.pd .box .eyebrow{text-align:center}
+.pd svg{width:100%;height:auto;display:block;margin-top:10px}
+.pd .cap{font-size:14px;color:var(--ink-dim);text-align:center;margin-top:8px}
+@media(max-width:760px){.pd{grid-template-columns:1fr}}
+/* timeline progettazione */
+.tl{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px;counter-reset:t}
+.tl li{border-top:2px solid var(--gold);padding-top:16px;counter-increment:t}
+.tl li:before{content:"0" counter(t);font-family:var(--serif);font-size:30px;color:var(--gold);line-height:1;display:block}
+.tl h3{font-size:19px;margin-top:8px}
+.tl p{font-size:14.5px;color:var(--ink-dim);margin-top:6px;line-height:1.5}
+@media(max-width:820px){.tl{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.tl{grid-template-columns:1fr}}
+.cone-box{margin-top:44px;border:1px solid var(--line-soft);padding:30px 26px;background:rgba(0,0,0,.35)}
+.seals3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.seals3 .seal{padding:24px 22px}
+.seals3 .seal h3{font-size:19px}
+.seals3 .seal p{font-size:14.5px;color:var(--ink-dim);line-height:1.5}
+@media(max-width:820px){.seals3{grid-template-columns:1fr}}
+
+.form-err{color:#E39A84;font-size:14px;margin:0}
+input.bad{border-color:#E39A84}
+/* loghi + risultati */
+.logos{padding:34px 0 40px;border-top:1px solid var(--line-soft);position:relative;z-index:2;overflow:hidden}
+.marquee{margin-top:22px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.track{display:flex;align-items:center;gap:64px;width:max-content;animation:scorri 60s linear infinite}
+.track img{height:40px;width:auto;opacity:.72}
+@keyframes scorri{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.track{animation:none;flex-wrap:wrap;width:auto;justify-content:center}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:44px;border:1px solid var(--line-soft)}
+.stats div{padding:26px 22px;border-right:1px solid var(--line-soft);text-align:center}
+.stats div:last-child{border-right:0}
+.stats b{display:block;font-family:var(--serif);font-size:clamp(34px,4.4vw,52px);color:var(--gold);line-height:1;font-weight:600}
+.stats span{display:block;font-size:14px;color:var(--ink-dim);margin-top:10px;line-height:1.4}
+@media(max-width:760px){.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--line-soft)}}
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:26px}
+@media(max-width:900px){.cases{grid-template-columns:1fr}}
+.case{border:1px solid var(--line);background:rgba(237,232,222,.028);padding:26px 24px;display:flex;flex-direction:column}
+.case .who b{display:block;font-family:var(--serif);font-size:22px;font-weight:600}
+.case .who small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint);margin-top:4px}
+.case .who img.lg{height:34px;width:auto;display:block;margin-bottom:6px}
+.case .q{font-family:var(--serif);font-style:italic;font-size:26px;line-height:1.3;margin:16px 0 10px;color:var(--ink)}
+.case .kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:auto;padding-top:18px}
+.case .kpi div{border-top:1px solid var(--line);padding-top:10px}
+.case .kpi b{display:block;font-family:var(--serif);font-size:24px;color:var(--gold);font-weight:600;line-height:1}
+.case .kpi span{font-size:12.5px;color:var(--ink-dim)}
+.ba{margin-top:16px}
+.ba .l{display:block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-dim);margin-bottom:6px}
+.ba .r{display:flex;align-items:center;gap:10px;margin-bottom:5px}
+.ba .r i{display:block;height:12px;background:#4a463f;min-width:3px}
+.ba .r.after i{background:linear-gradient(90deg,var(--gold-lo),var(--gold-hi))}
+.ba .r em{font-style:normal;font-size:13px;color:var(--ink-dim);white-space:nowrap}
+.ba .r.after em{color:var(--gold)}
+.sw{display:inline-block;width:10px;height:10px;background:#4a463f;margin:0 4px -1px 0}.sw.g{background:var(--gold);margin-left:8px}
 </style>
 </head>
 <body>
-
 <!-- ═══════════ HERO ═══════════ -->
 <section style="padding:118px 0 92px">
   <div class="wrap center narrow">
     <div class="eyebrow">Marketing Genius · Quantum Systems Custom</div>
-    <h1>Installiamo <span class="gold">libertà</span>.<br>Questo è il livello più alto.</h1>
+    <h1>Installiamo <span class="gold">libertà</span><br>attraverso<br><span class="gold">sistemi intelligenti</span></h1>
 
-    <p class="lede mt-m dim" style="max-width:720px;margin-left:auto;margin-right:auto">
-      Un software che fa quello che dici tu. Vedi chi sta lavorando su cosa, sai se sei in linea
-      prima che il mese finisca, e torni a decidere come si lavora in casa tua.
+    <p class="lede mt-m dim" style="max-width:760px;margin-left:auto;margin-right:auto">
+      Creiamo un sistema che fa quello che dici tu. Come?<br>
+      Vuoi fare tu il lavoro: ti affianchiamo con consulenze o formazione.<br>
+      Non vuoi lavorare tu: creiamo tutto noi e facciamo analisi periodiche.
     </p>
 
-    <div class="mt-l"><a class="btn" href="#candidati">Chiedi uno dei due posti</a></div>
-    <p class="sm faint mt-m">In questo momento restano due posti di Progettazione per settembre. Ti
-      diciamo chiaramente se ti serve o no, e perché.</p>
+    <div class="mt-l"><a class="btn" href="#candidati">Chiedi la tua analisi</a></div>
   </div>
 </section>
 
-<!-- ═══════════ PROVA ═══════════ -->
-<section class="alt" style="padding-top:70px">
-  <div class="wrap">
-    <div class="narrow center">
-      <div class="eyebrow">Perché ascoltarci</div>
-      <h2 class="mt-m">Tre cose vere, prima di chiederti qualsiasi cosa</h2>
-    </div>
-    <div class="proof mt-l">
-      <div>
-        <b>Il software dei nostri venditori ce lo siamo costruiti noi.</b>
-        <p class="sm dim">I programmi in affitto non facevano quello che serviva alla nostra sala
-          vendite. Il Quantum Closing System esiste per quel motivo. Non è in vendita: è la prova
-          che sappiamo costruire.</p>
-      </div>
-      <div>
-        <b>Nel 2017 abbiamo pagato 5.000 € per un giro di schermate finte, e nient&rsquo;altro.</b>
-        <p class="sm dim">Nessuna analisi, nessuna documentazione, nessun requisito scritto. Con la
-          stessa cifra oggi ti diamo le tre cose che allora mancavano.</p>
-      </div>
-      <div>
-        <b>L&rsquo;analisi di fattibilità l&rsquo;abbiamo già fatta, su un cliente in casa.</b>
-        <p class="sm dim">Dentro i suoi programmi, prima di scrivere una riga di codice, per
-          rispondere alla domanda che conta: questa cosa qui si può fare davvero.</p>
-      </div>
-    </div>
-  </div>
-</section>
 
-<!-- ═══════════ IL DOLORE, IN PAROLE LORO ═══════════ -->
-<section>
+
+<!-- ═══════════ LOGHI ═══════════ -->
+<div class="logos" role="region" aria-label="Alcune delle aziende con cui abbiamo lavorato">
+  <div class="eyebrow center">Alcune delle aziende con cui abbiamo lavorato</div>
+  <div class="marquee"><div class="track"><img src="assets/loghi/canary.png" alt="Canary Global Consulting" loading="lazy"><img src="assets/loghi/paffi.png" alt="Paffi Consulting" loading="lazy"><img src="assets/loghi/studio-buda.png" alt="Studio Buda" loading="lazy"><img src="assets/loghi/capital-home.png" alt="Capital Home" loading="lazy"><img src="assets/loghi/akasha.png" alt="Akasha Luxury" loading="lazy"><img src="assets/loghi/bettina-henn.png" alt="Bettina Henn" loading="lazy"><img src="assets/loghi/cm-solution.png" alt="CM Solution" loading="lazy"><img src="assets/loghi/antonio-neri.png" alt="Antonio Neri" loading="lazy"><img src="assets/loghi/modamica.png" alt="Modamica" loading="lazy"><img src="assets/loghi/osirida.png" alt="Osirida" loading="lazy"><img src="assets/loghi/alesi.png" alt="Alesi" loading="lazy"><img src="assets/loghi/spazio-infissi.png" alt="Spazio Infissi" loading="lazy"><img src="assets/loghi/acquaservice.png" alt="AcquaService" loading="lazy"><img src="assets/loghi/m2contract.png" alt="M2Contract" loading="lazy"><img src="assets/loghi/sicily-bags.png" alt="Sicily Bags" loading="lazy"><img src="assets/loghi/canary.png" alt="" aria-hidden="true" loading="lazy"><img src="assets/loghi/paffi.png" alt="" aria-hidden="true" loading="lazy"><img src="assets/loghi/studio-buda.png" alt="" aria-hidden="true" loading="lazy"><img src="assets/loghi/capital-home.png" alt="" aria-hidden="true" loading="lazy"><img src="assets/loghi/akasha.png" alt="" aria-hidden="true" loading="lazy"><img src="assets/loghi/bettina-henn.png" alt="" aria-hidden="true" loading="lazy"><img src="assets/loghi/cm-solution.png" alt="" aria-hidden="true" loading="lazy"><img src="assets/loghi/antonio-neri.png" alt="" aria-hidden="true" loading="lazy"><img src="assets/loghi/modamica.png" alt="" aria-hidden="true" loading="lazy"><img src="assets/loghi/osirida.png" alt="" aria-hidden="true" loading="lazy"><img src="assets/loghi/alesi.png" alt="" aria-hidden="true" loading="lazy"><img src="assets/loghi/spazio-infissi.png" alt="" aria-hidden="true" loading="lazy"><img src="assets/loghi/acquaservice.png" alt="" aria-hidden="true" loading="lazy"><img src="assets/loghi/m2contract.png" alt="" aria-hidden="true" loading="lazy"><img src="assets/loghi/sicily-bags.png" alt="" aria-hidden="true" loading="lazy"></div></div>
+</div>
+
+<!-- ═══════════ IL PROBLEMA ═══════════ -->
+<section class="alt">
   <div class="wrap">
     <div class="narrow">
       <div class="eyebrow">Da dove si parte</div>
       <h2 class="mt-m">Se ti riconosci in tre di queste, sei nel posto giusto</h2>
       <hr class="rule">
-      <p class="dim">Sono le frasi che sentiamo dagli imprenditori strutturati, quasi con le stesse
-        parole. Nessuna di queste parla di digitalizzazione. Parlano tutte di operatività.</p>
+      <p class="dim">Sono le frasi che sentiamo dagli imprenditori, quasi con le stesse parole.
+        Nessuna parla di tecnologia. Parlano tutte di tempo e di clienti persi.</p>
     </div>
-
     <div class="grid g2 mt-l">
       <div class="pain"><p><b>Non sai a colpo d&rsquo;occhio chi ha in mano cosa</b><br>
-        <span class="dim sm">Le pratiche, gli ordini, i preventivi: chi li ha presi, a che punto sono,
-        e da quanto sono fermi lì.</span></p></div>
-
-      <div class="pain"><p><b>Vuoi assegnare un incarico a una persona e non trovi l&rsquo;attività da collegare</b><br>
-        <span class="dim sm">Il programma che usi conosce le attività, conosce le persone, e non le
-        mette insieme come servirebbe a te.</span></p></div>
-
-      <div class="pain"><p><b>Lo stesso articolo lo vendi a quattro prezzi diversi</b><br>
-        <span class="dim sm">Uno a 4 euro, uno a 4,50, uno a 5, uno a 6. Quel prezzo sta in testa a
-        qualcuno, non dentro un sistema.</span></p></div>
-
-      <div class="pain"><p><b>Hai scritto le procedure e non hai modo di sapere se le seguono</b><br>
-        <span class="dim sm">Le persone lavorano, i risultati arrivano, e come ci si arriva resta
-        fuori da qualsiasi schermata.</span></p></div>
-
+        <span class="dim sm">Pratiche, ordini, preventivi: chi li ha presi, a che punto sono, da quanto sono fermi.</span></p></div>
+      <div class="pain"><p><b>Chi ti scrive dal sito viene richiamato il giorno dopo</b><br>
+        <span class="dim sm">E nel frattempo ha già chiesto a qualcun altro.</span></p></div>
+      <div class="pain"><p><b>Al telefono risponde chi è libero, quando è libero</b><br>
+        <span class="dim sm">Le chiamate perse non le conta nessuno, e non richiama nessuno.</span></p></div>
+      <div class="pain"><p><b>Hai centinaia di clienti fermi in rubrica</b><br>
+        <span class="dim sm">Ti hanno già comprato una volta. Nessuno li ricontatta.</span></p></div>
       <div class="pain"><p><b>Hai già pagato per strumenti che nessuno usa</b><br>
-        <span class="dim sm">Il programma c&rsquo;è, il canone parte ogni mese, e in azienda si continua
-        a lavorare come prima.</span></p></div>
-
-      <div class="pain"><p><b>Hai fatto sviluppare cose che poi non servivano</b><br>
-        <span class="dim sm">Perché quando si comincia a costruire senza requisiti scritti, si
-        costruisce quello che sembrava chiaro a voce.</span></p></div>
-
+        <span class="dim sm">Il canone parte ogni mese, e in azienda si lavora come prima.</span></p></div>
       <div class="pain"><p><b>Ti accorgi a fine mese se sei in linea</b><br>
         <span class="dim sm">Quando il mese è chiuso e correggere costa dieci volte tanto.</span></p></div>
-
-      <div class="pain"><p><b>Il software pronto ti obbliga al suo modo di lavorare</b><br>
-        <span class="dim sm">Sei tu che ti adatti al programma, e ogni volta perdi un pezzo di come
-        avevi deciso di far girare l&rsquo;azienda.</span></p></div>
     </div>
 
-    <div class="narrow mt-xl center">
-      <p class="quote">Chi vuole costruire il proprio software ha sempre
-        <span class="gold">bisogno di controllo</span>, e con i sistemi pronti che ci sono là fuori
-        non riesce a ottenerlo.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════ LA DESTINAZIONE ═══════════ -->
-<section class="alt">
-  <div class="wrap">
-    <div class="narrow">
-      <div class="eyebrow">Cosa compri davvero</div>
-      <h2 class="mt-m">La cosa che compri ha un nome, e non è &laquo;un gestionale&raquo;</h2>
-      <hr class="rule">
-      <p class="dim">Si chiama libertà. In Marketing Genius la installiamo a vari livelli, dal
-        protocollo in poi. Questo è il livello più alto, quello che arriva dove lo standard si
-        ferma.</p>
-    </div>
-
-    <div class="grid g4 mt-l">
-      <div class="card gold-edge"><h3>Vedi chi lavora</h3>
-        <p class="sm dim">Chi sta su cosa adesso, cosa è fermo, e da quanto. Senza chiederlo a
-          nessuno e senza aspettare la riunione del lunedì.</p></div>
-      <div class="card gold-edge"><h3>Sai se sei in linea</h3>
-        <p class="sm dim">I numeri che contano davvero per te, su una schermata sola, mentre il mese
-          è ancora aperto e si può ancora intervenire.</p></div>
-      <div class="card gold-edge"><h3>Decidi tu come si lavora</h3>
-        <p class="sm dim">Il flusso lo scrivi tu. Le pratiche, gli stati, i responsabili, i
-          permessi: come li vuoi, non come li ha decisi il fornitore.</p></div>
-      <div class="card gold-edge"><h3>Aggiungi un pezzo quando serve</h3>
-        <p class="sm dim">In affitto chiedi il permesso al padrone di casa. Da proprietario aggiungi
-          un piano, fai la piscina, cambi destinazione d&rsquo;uso.</p></div>
-    </div>
-
-    <div class="narrow mt-xl center">
-      <p class="lede">Il software è il modo. La libertà di comandare in casa tua è il motivo.</p>
+    <div class="costbar" role="img" aria-label="Esempio: quanto costa in un anno restare così, circa 26.000 euro">
+      <div class="tot"><div><div class="eyebrow">Quanto ti costa restare così · esempio</div>
+        <p class="sm dim mt-s">Un&rsquo;azienda di servizi di 10 persone, la stessa del report qui sotto.</p></div>
+        <div style="text-align:right"><b>≈ 26.000 €</b><div class="xs faint">l&rsquo;anno, che quasi nessuno somma</div></div></div>
+      <div class="bar">
+        <span style="width:43%;background:linear-gradient(90deg,#8A6A32,#A8843F)"></span>
+        <span style="width:23%;background:#C6A15B"></span>
+        <span style="width:19%;background:#E0C987"></span>
+        <span style="width:15%;background:#F3DF9A"></span>
+      </div>
+      <div class="legend">
+        <div><i style="background:#A8843F"></i>Ore fatte a mano, 9 a settimana<b>11.200 €</b></div>
+        <div><i style="background:#C6A15B"></i>Canoni doppi o che nessuno usa<b>6.000 €</b></div>
+        <div><i style="background:#E0C987"></i>Contatti dal sito persi per il ritardo<b>5.000 €</b></div>
+        <div><i style="background:#F3DF9A"></i>Clienti fermi mai ricontattati<b>3.700 €</b></div>
+      </div>
+      <p class="xs faint mt-m">Numeri di esempio, non una perizia: nell&rsquo;Analisi li calcoliamo sui tuoi.</p>
     </div>
   </div>
 </section>
 
-<!-- ═══════════ COSA CONTIENE LA PROGETTAZIONE ═══════════ -->
-<section>
+<!-- ═══════════ L'ANALISI ═══════════ -->
+<section id="analisi">
   <div class="wrap">
     <div class="narrow center">
-      <div class="eyebrow">Il primo prodotto</div>
-      <h2 class="mt-m">Progettazione <span class="gold">Software Strategica</span></h2>
-      <p class="lede mt-m dim">Alla fine hai in mano il progetto esecutivo del software che ha più
-        senso costruire per te, con dentro la risposta alla domanda vera: sui sistemi che hai già,
-        questa cosa si può fare. Si chiude in 3-5 incontri.</p>
+      <div class="eyebrow">Il primo passo è sempre lo stesso</div>
+      <h2 class="mt-m">Prima la diagnosi, <span class="gold">poi la cura</span></h2>
+      <hr class="rule c">
+      <p class="lede dim">Un medico non ti prescrive niente prima di averti visitato. Noi
+        nemmeno: prima guardiamo come lavora la tua azienda, poi ti diciamo cosa conviene fare.
+        Anche quando la risposta è &laquo;niente&raquo;.</p>
     </div>
 
-    <div class="grid g2 mt-xl" style="gap:26px">
-      <div class="card gold-edge"><span class="n">1</span>
-        <h3>L&rsquo;analisi di fattibilità sui tuoi sistemi</h3>
-        <p class="sm dim">Entriamo nei programmi che usi già e verifichiamo due cose: se si lasciano
-          collegare, e se i dati che contengono sono coerenti fra loro. Da lì esce un resoconto
-          scritto: cosa si può fare, quanto costa, e quali sono le difficoltà che incontreremo.
-          È la parte che nessuno fa, ed è la ragione per cui i progetti software si allungano.</p></div>
-
-      <div class="card gold-edge"><span class="n">2</span>
-        <h3>I requisiti scritti, e lo Scope of Work che firmi</h3>
-        <p class="sm dim">Scrivere i requisiti è la parte più difficile del mestiere, e vengono
-          quasi sempre diversi da come te li immaginavi: succede a chiunque, e succede prima di
-          spendere. Poi diventano una pagina sola che firmi. Non è il contratto. È il documento che
-          dice esattamente cosa otterrai.</p></div>
-
-      <div class="card gold-edge"><span class="n">3</span>
-        <h3>La presentazione del sistema, che ti mostriamo noi</h3>
-        <p class="sm dim">Schermata per schermata, condotta da noi, con te che guardi e dici cosa
-          cambiare. <b>Due giri di revisione compresi</b>, e le modifiche entrano nei requisiti
-          mentre siamo ancora seduti insieme, quando cambiare idea costa zero. Non ti lasciamo un
-          prototipo da smanettare per conto tuo: sposta la conversazione sul colore di un bottone e
-          sulla posizione di un menu, e intanto la domanda che vale i tuoi soldi resta senza
-          risposta. <b>Ti lasciamo la registrazione della presentazione e le schermate, che puoi
-          rivedere e far vedere a chi decide con te.</b></p></div>
-
-      <div class="card gold-edge"><span class="n">4</span>
-        <h3>La documentazione esecutiva</h3>
-        <p class="sm dim">Il manuale di costruzione completo, pronto per essere consegnato a
-          qualsiasi sviluppatore: il tuo, il nostro, o quello che sceglierai domani. Ogni funzione
-          pesata per impatto commerciale, non solo per fattibilità tecnica.</p></div>
+    <div class="steps3">
+      <div class="s"><div class="k">1</div><h3>Ti ascoltiamo</h3><div class="t">Una call di un&rsquo;ora</div>
+        <p>Dove perdi tempo, dove perdi clienti, cosa ti fa arrabbiare ogni settimana.</p></div>
+      <div class="ar"></div>
+      <div class="s"><div class="k">2</div><h3>Studiamo</h3><div class="t">Due giorni</div>
+        <p>Guardiamo i programmi che usi e cerchiamo le soluzioni giuste per te, non le più di moda.</p></div>
+      <div class="ar"></div>
+      <div class="s"><div class="k">3</div><h3>Ti presentiamo il piano</h3><div class="t">Dal vivo, mai per email</div>
+        <p>Cosa ti costa il problema, cosa conviene fare, cosa cambia in 90 giorni.</p></div>
     </div>
 
-    <div class="note mt-l narrow"><b>In una riga:</b> quello che compri è un verdetto sulla
-      fattibilità con dentro il progetto per costruirla, e la certezza di cosa costerà.</div>
-
-    <div class="grid g2 mt-xl" style="gap:44px;align-items:center">
-      <div class="docmock" aria-hidden="true">
-        <div class="eyebrow" style="margin-bottom:18px">Accordo di Progettazione · 1 pagina</div>
-        <div class="dl m"></div><div class="dl"></div><div class="dl s"></div>
-        <div class="dl g" style="margin-top:20px"></div>
-        <div class="dl"></div><div class="dl m"></div><div class="dl s"></div>
-        <div class="dl g" style="margin-top:20px"></div>
-        <div class="dl m"></div><div class="dl s"></div>
-        <div class="sig">Firma cliente · data di consegna</div>
+    <div class="rep-split">
+      <div class="report" aria-label="Esempio di report dell'Analisi">
+        <div class="rh"><span>Analisi · esempio</span><span>Azienda di servizi · 10 persone</span></div>
+        <h4>Dove perdi tempo e clienti, e cosa conviene fare</h4>
+        <div class="lab">1 · La diagnosi</div>
+        <div class="diag"><p>Tre programmi che non si parlano: 9 ore a settimana di lavoro a mano. I contatti dal sito vengono richiamati dopo due giorni.</p><b>9 h / sett.</b></div>
+        <div class="lab">2 · Le tre opportunità</div>
+        <table>
+          <thead><tr><th>Cosa</th><th>Oggi</th><th>Dopo</th><th>Recuperi</th></tr></thead>
+          <tbody>
+            <tr><td>Risposta ai contatti dal sito</td><td class="bef">2 giorni</td><td>5 minuti</td><td class="gain">+ appuntamenti</td></tr>
+            <tr><td>Preventivi</td><td class="bef">40 min l&rsquo;uno</td><td>10 min</td><td class="gain">6 h / sett.</td></tr>
+            <tr><td>Report del lunedì</td><td class="bef">3 h a mano</td><td>automatico</td><td class="gain">3 h / sett.</td></tr>
+          </tbody>
+        </table>
+        <div class="lab">3 · I prossimi 90 giorni</div>
+        <div class="plan"><div><b>Mese 1</b>Risposta immediata ai contatti</div><div><b>Mese 2</b>Preventivi guidati</div><div><b>Mese 3</b>Report che arriva da solo</div></div>
+        <div class="stamp">Esempio illustrativo: i numeri veri escono dalla tua Analisi.</div>
       </div>
       <div>
-        <h3>La pagina che rende impossibile fraintendersi</h3>
-        <p class="dim mt-s">Cosa è compreso nel prezzo, cosa non lo è, entro quando arriva e chi
-          decide quando una cosa è finita. È l&rsquo;Accordo di Progettazione: lo firmi prima che
-          partiamo, e da quel momento i confini si vedono da entrambe le parti.</p>
-        <p class="dim">È il documento che fa la differenza fra un software che arriva e uno che si
-          allunga. Nella nostra esperienza, quando le due parti raccontano la stessa cosa con parole
-          diverse, il problema era sempre lì.</p>
+        <h3>Cosa ti portiamo</h3>
+        <ul class="list mt-m">
+          <li><b>La diagnosi</b>, con quanto ti costa oggi il problema in ore e in clienti.</li>
+          <li><b>Tre opportunità</b> concrete, ognuna con il prima e il dopo.</li>
+          <li><b>Il piano dei prossimi 90 giorni</b>: cosa fare prima, cosa dopo, cosa mai.</li>
+          <li><b>Chi fa cosa</b>: tu, il tuo team, o noi.</li>
+        </ul>
+        <p class="dim sm mt-m">Te lo presentiamo in una call e rispondiamo alle domande. Poi il
+          documento resta tuo, qualunque cosa decidi.</p>
+        <div class="mt-l"><a class="btn" href="#candidati">Chiedi la tua analisi</a></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ═══════════ CONO D'INCERTEZZA ═══════════ -->
-<section>
+<!-- ═══════════ TRE STRADE ═══════════ -->
+<section class="alt" id="servizi">
   <div class="wrap">
-    <div class="narrow">
-      <div class="eyebrow">Perché si parte da qui</div>
-      <h2 class="mt-m">Nel software <em class="it">non esiste finito</em></h2>
-      <hr class="rule">
-      <p class="dim">Chi compra non sa cosa compra finché non lo vede. Chi costruisce non sa quanto
-        costa finché non ha guardato dentro l&rsquo;azienda. Un preventivo dato al buio è un numero
-        inventato con precisione.</p>
+    <div class="narrow center">
+      <div class="eyebrow">Dopo l&rsquo;Analisi</div>
+      <h2 class="mt-m">Scegli quanto lavoro <span class="gold">tenere per te</span></h2>
+      <hr class="rule c">
+    </div>
+    <svg class="bivio" viewBox="0 0 900 190" aria-hidden="true">
+      <g fill="none" stroke="#C6A15B" stroke-width="1.4">
+        <path d="M450 62 V96 M450 96 C450 120 150 110 150 150 M450 96 V150 M450 96 C450 120 750 110 750 150"/>
+      </g>
+      <rect x="360" y="14" width="180" height="48" fill="#0B0B0C" stroke="#C6A15B"/>
+      <text x="450" y="44" text-anchor="middle" font-family="Helvetica,Arial" font-size="15" font-weight="700" letter-spacing="2" fill="#EDE8DE">L&apos;ANALISI</text>
+      <g font-family="Helvetica,Arial" font-size="12.5" font-weight="700" letter-spacing="1.6" text-anchor="middle">
+        <text x="150" y="176" fill="#C6A15B">LO FAI TU, TI GUIDIAMO</text>
+        <text x="450" y="176" fill="#C6A15B">LO IMPARA IL TUO TEAM</text>
+        <text x="750" y="176" fill="#C6A15B">LO FACCIAMO NOI</text>
+      </g>
+      <g fill="#C6A15B"><circle cx="150" cy="152" r="5"/><circle cx="450" cy="152" r="5"/><circle cx="750" cy="152" r="5"/></g>
+    </svg>
+    <div class="bivio-narrow">L&rsquo;Analisi → tre strade</div>
+    <div class="grid g3 mt-l svc">
+      <div class="card gold-edge">
+        <svg class="ill" viewBox="0 0 160 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="34" cy="30" r="10"/><path d="M18 62c2-12 9-18 16-18s14 6 16 18"/>
+          <circle cx="126" cy="30" r="10"/><path d="M110 62c2-12 9-18 16-18s14 6 16 18"/>
+          <path d="M10 66h140"/><path d="M28 66v24M132 66v24"/>
+          <rect x="60" y="40" width="40" height="26" rx="2"/><path d="M66 48h28M66 54h20M66 60h24"/>
+          <path d="M92 58l10-10" stroke-width="2.4"/></g></svg>
+        <div class="eyebrow mt-s">01</div>
+        <h3 class="mt-s">Consulenze</h3>
+        <p class="dim sm">Un incontro con chi decide, per capire dove l&rsquo;AI ti fa guadagnare o
+          risparmiare davvero, e in che ordine muoverti.</p>
+        <ol class="flow"><li>Ascolto</li><li>Mappa</li><li>Piano</li></ol>
+        <ul class="list sm mt-m">
+          <li>Analisi di processi, numeri e strumenti che usi oggi</li>
+          <li>Mappa scritta dei punti dove perdi clienti e ore</li>
+          <li>Piano d&rsquo;azione con le priorità: cosa fare prima, cosa dopo, cosa mai</li>
+          <li>Verifica dei risultati a distanza di tempo</li>
+        </ul>
+      </div>
+      <div class="card gold-edge">
+        <svg class="ill" viewBox="0 0 160 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="22" y="12" width="116" height="66" rx="4"/><path d="M62 90h36M80 78v12"/>
+          <rect x="34" y="24" width="52" height="14" rx="7"/><rect x="74" y="44" width="52" height="14" rx="7"/>
+          <path d="M42 31h30M82 51h30"/><path d="M38 66h12M56 66h12M74 66h12" stroke-width="3"/>
+          <path d="M120 66l6 6 10-14"/></g></svg>
+        <div class="eyebrow mt-s">02</div>
+        <h3 class="mt-s">Formazione AI</h3>
+        <p class="dim sm">Sessioni pratiche per te e il tuo team, sui casi veri della tua azienda,
+          finché l&rsquo;AI non diventa un&rsquo;abitudine di lavoro.</p>
+        <div class="levels" aria-label="Percorso: base, pratica, autonomia"><span><i style="width:33%"></i>Base</span><span><i style="width:66%"></i>Pratica</span><span><i style="width:100%"></i>Autonomia</span></div>
+        <ul class="list sm mt-m">
+          <li>Gli strumenti AI giusti per ogni ruolo, senza provarli tutti</li>
+          <li>Esercizi sui documenti, le email e i clienti della tua azienda</li>
+          <li>Prompt, procedure e modelli pronti da usare il giorno dopo</li>
+          <li>Regole chiare su dati, privacy e cosa non dare all&rsquo;AI</li>
+        </ul>
+      </div>
+      <div class="card gold-edge">
+        <svg class="ill" viewBox="0 0 160 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="58" y="28" width="44" height="44" rx="4"/><rect x="68" y="38" width="24" height="24" rx="2"/>
+          <path d="M66 28v-8M74 28v-8M86 28v-8M94 28v-8M66 72v8M74 72v8M86 72v8M94 72v8"/>
+          <path d="M58 40H34l-10-12M58 60H34l-10 12M102 40h24l10-12M102 60h24l10 12"/>
+          <circle cx="20" cy="24" r="5"/><circle cx="20" cy="76" r="5"/><circle cx="140" cy="24" r="5"/><circle cx="140" cy="76" r="5"/></g></svg>
+        <div class="eyebrow mt-s">03</div>
+        <h3 class="mt-s">Installazione Sistemi</h3>
+        <p class="dim sm">Progettiamo, costruiamo e accendiamo i sistemi dentro la tua azienda,
+          collegati agli strumenti che usi già.</p>
+        <ol class="flow"><li>Progetto</li><li>Costruzione</li><li>Attivazione</li></ol>
+        <ul class="list sm mt-m">
+          <li>Progettazione Software Strategica e software su misura</li>
+          <li><b>Quantum Fatturato Nascosto</b>, i sette sistemi AI qui sotto</li>
+          <li>Agenti AI su WhatsApp, sito, social e telefono</li>
+          <li>Collegamento con CRM, gestionale e strumenti esistenti</li>
+        </ul>
+      </div>
     </div>
 
-    <div class="mt-xl" style="border:1px solid var(--line-soft);padding:38px 30px;background:rgba(0,0,0,.35)">
-      <div class="eyebrow center">Quanto si stringe la forbice</div>
+  </div>
+</section>
+
+<!-- ═══════════ QUANTUM FATTURATO NASCOSTO ═══════════ -->
+<section id="fatturato-nascosto">
+  <div class="wrap">
+    <div class="narrow">
+      <div class="eyebrow">Il nostro sistema più avanzato</div>
+      <h2 class="mt-m">Quantum <span class="gold">Fatturato Nascosto</span></h2>
+      <hr class="rule">
+      <p class="lede">Una parte del fatturato che ti manca è già dentro la tua azienda. Si perde
+        in sette punti, lungo la strada che fa ogni cliente. Su ognuno mettiamo un sistema AI.</p>
+    </div>
+    <ol class="journey">
+      <li><span class="dot">1</span><div><div class="st">Pubblicità</div><div class="leak">Chi clicca aspetta ore una risposta</div>
+        <div class="sys">Ads + Follow-up AI<small>Risponde subito a ogni nuovo contatto</small></div></div></li>
+      <li><span class="dot">2</span><div><div class="st">Sito</div><div class="leak">Il sito mostra, ma non parla con nessuno</div>
+        <div class="sys">Sito AI<small>Risponde, qualifica e raccoglie i contatti</small></div></div></li>
+      <li><span class="dot">3</span><div><div class="st">Primo contatto</div><div class="leak">Richiamato il giorno dopo, se va bene</div>
+        <div class="sys">Follow-up Lead dal Sito<small>Lo segue fino all&rsquo;appuntamento</small></div></div></li>
+      <li><span class="dot">4</span><div><div class="st">Telefono</div><div class="leak">Chiamate perse quando siete impegnati</div>
+        <div class="sys">Receptionist AI<small>Risponde, informa e fissa gli appuntamenti</small></div></div></li>
+      <li><span class="dot">5</span><div><div class="st">Vendita</div><div class="leak">Le call si chiudono a sensazione</div>
+        <div class="sys">Coach Vendite AI<small>Dice cosa correggere nella prossima call</small></div></div></li>
+      <li><span class="dot">6</span><div><div class="st">Dopo l&rsquo;acquisto</div><div class="leak">Il cliente contento non lo dice a nessuno</div>
+        <div class="sys">Recensioni &amp; Passaparola<small>Chiede la recensione al momento giusto</small></div></div></li>
+      <li><span class="dot">7</span><div><div class="st">Mesi dopo</div><div class="leak">Il cliente resta fermo in rubrica</div>
+        <div class="sys">Riattivazione Database<small>Lo ricontatta con il messaggio giusto</small></div></div></li>
+    </ol>
+    <div class="journey-note">
+      <p>Non serve accenderli tutti insieme: si parte dal punto in cui oggi perdi di più, e
+        l&rsquo;Analisi ti dice qual è. I costi d&rsquo;uso (telefonia, messaggi WhatsApp, pubblicità) li paghi
+        direttamente ai fornitori.</p>
+      <a class="btn" href="#candidati">Chiedi la tua analisi</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ RISULTATI ═══════════ -->
+<section class="alt" id="risultati">
+  <div class="wrap">
+    <div class="narrow center">
+      <div class="eyebrow">Dai sistemi dei clienti</div>
+      <h2 class="mt-m">Cosa succede quando <span class="gold">il sistema lavora</span></h2>
+      <hr class="rule c">
+    </div>
+    <div class="stats">
+      <div><b>13</b><span>aziende con un assistente AI su WhatsApp</span></div>
+      <div><b>951</b><span>conversazioni gestite dall&rsquo;AI</span></div>
+      <div><b>622</b><span>senza un solo messaggio scritto da una persona</span></div>
+      <div><b>1 su 2</b><span>messaggi dell&rsquo;AI mandati fuori orario: sera, mattina presto, weekend</span></div>
+    </div>
+    <div class="cases">
+      <div class="case">
+        <div class="who"><b>Sara Isolini</b><small>Performance coach</small></div>
+        <p class="q">&laquo;Ha venduto 6 consulenze, non son poche.&raquo;</p>
+        <p class="sm dim">Sara, in call il 1° ottobre 2026, parla del suo assistente AI. I numeri sotto sono solo WhatsApp, da maggio.</p>
+        <div class="kpi"><div><b>388</b><span>conversazioni</span></div><div><b>57%</b><span>fuori orario</span></div><div><b>0,7 min</b><span>per rispondere (mediana)</span></div></div>
+      </div>
+      <div class="case">
+        <div class="who"><img src="assets/loghi/spazio-infissi.png" alt="Spazio Infissi" class="lg"><small>Serramenti</small></div>
+        <p class="sm" style="margin-top:14px">Prima e dopo l&rsquo;assistente AI su WhatsApp: quanto si risponde a chi scrive per primo.</p>
+        <div class="ba"><span class="l">Risposti entro un&rsquo;ora</span>
+          <div class="r"><i style="width:58%"></i><em>58%</em></div><div class="r after"><i style="width:100%"></i><em>100%</em></div></div>
+        <div class="ba"><span class="l">Senza risposta dopo 24 ore</span>
+          <div class="r"><i style="width:25%"></i><em>25%</em></div><div class="r after"><i style="width:1%"></i><em>0%</em></div></div>
+        <p class="xs faint mt-s"><span class="sw"></span>prima <span class="sw g"></span>dopo · 26 casi</p>
+      </div>
+      <div class="case">
+        <div class="who"><img src="assets/loghi/akasha.png" alt="Akasha Luxury" class="lg"><small>Lusso e benessere</small></div>
+        <p class="lede" style="margin:16px 0 10px">Oltre 50 contatti reali e 2 richieste di appuntamento nella prima settimana di inserzioni (agosto 2026).</p>
+        <p class="sm dim">Funnel con webinar, messaggi WhatsApp ed email partiti in automatico, e assistente AI sulle risposte.</p>
+      </div>
+    </div>
+    <p class="xs faint center mt-l">Numeri in alto, Sara e Spazio Infissi: letti dai CRM dei clienti a novembre 2026, solo WhatsApp, per difetto. Frase di Sara e dato Akasha: riferiti dai clienti.</p>
+  </div>
+</section>
+
+<!-- ═══════════ PROGETTAZIONE SOFTWARE ═══════════ -->
+<section id="progettazione">
+  <div class="wrap">
+    <div class="narrow">
+      <div class="eyebrow">Quando serve un software tutto tuo</div>
+      <h2 class="mt-m">Progettazione <span class="gold">Software Strategica</span></h2>
+      <hr class="rule">
+      <p class="dim">Quando i programmi pronti ti obbligano a lavorare a modo loro, il passo
+        successivo è un sistema costruito su come lavori tu. Prima di costruirlo, lo progettiamo:
+        è il modo meno caro di arrivarci.</p>
+    </div>
+
+    <div class="pd">
+      <div class="box"><div class="eyebrow faint" style="color:var(--ink-faint)">Oggi</div>
+        <svg viewBox="0 0 360 200" aria-label="Oggi: sei programmi scollegati con persone che ricopiano i dati">
+          <g font-family="Helvetica,Arial" font-size="12" fill="#A9A296" text-anchor="middle">
+            <rect x="20" y="20" width="90" height="34" fill="none" stroke="#6E6960"/><text x="65" y="42">Gestionale</text>
+            <rect x="250" y="20" width="90" height="34" fill="none" stroke="#6E6960"/><text x="295" y="42">CRM</text>
+            <rect x="135" y="8" width="90" height="34" fill="none" stroke="#6E6960"/><text x="180" y="30">Excel</text>
+            <rect x="20" y="146" width="90" height="34" fill="none" stroke="#6E6960"/><text x="65" y="168">WhatsApp</text>
+            <rect x="250" y="146" width="90" height="34" fill="none" stroke="#6E6960"/><text x="295" y="168">Email</text>
+            <rect x="135" y="158" width="90" height="34" fill="none" stroke="#6E6960"/><text x="180" y="180">Agenda</text>
+          </g>
+          <g fill="none" stroke="#6E6960" stroke-dasharray="4 5">
+            <path d="M110 46 L160 92 M250 46 L200 92 M180 42 V82 M110 156 L160 112 M250 156 L200 112 M180 158 V122"/>
+          </g>
+          <g fill="#C6A15B"><circle cx="165" cy="96" r="7"/><circle cx="195" cy="96" r="7"/><circle cx="180" cy="112" r="7"/></g>
+        </svg>
+        <p class="cap">Persone che fanno da ponte fra programmi che non si parlano.</p></div>
+      <div class="box after"><div class="eyebrow">Dopo</div>
+        <svg viewBox="0 0 360 200" aria-label="Dopo: un sistema unico al centro collegato a tutto">
+          <g stroke="#C6A15B" stroke-width="1.4"><path d="M180 100 L65 37 M180 100 L295 37 M180 100 L180 25 M180 100 L65 163 M180 100 L295 163 M180 100 L180 175"/></g>
+          <g font-family="Helvetica,Arial" font-size="12" fill="#EDE8DE" text-anchor="middle">
+            <rect x="20" y="20" width="90" height="34" fill="#0B0B0C" stroke="#8A6A32"/><text x="65" y="42">Vendite</text>
+            <rect x="250" y="20" width="90" height="34" fill="#0B0B0C" stroke="#8A6A32"/><text x="295" y="42">Clienti</text>
+            <rect x="135" y="8" width="90" height="34" fill="#0B0B0C" stroke="#8A6A32"/><text x="180" y="30">Numeri</text>
+            <rect x="20" y="146" width="90" height="34" fill="#0B0B0C" stroke="#8A6A32"/><text x="65" y="168">Messaggi</text>
+            <rect x="250" y="146" width="90" height="34" fill="#0B0B0C" stroke="#8A6A32"/><text x="295" y="168">Pratiche</text>
+            <rect x="135" y="158" width="90" height="34" fill="#0B0B0C" stroke="#8A6A32"/><text x="180" y="180">Agenda</text>
+          </g>
+          <rect x="112" y="76" width="136" height="48" fill="#C6A15B"/>
+          <text x="180" y="105" text-anchor="middle" font-family="Helvetica,Arial" font-size="12.5" font-weight="700" fill="#0B0B0C">IL TUO SISTEMA</text>
+        </svg>
+        <p class="cap">Un sistema solo, costruito su come lavori tu, che resta tuo.</p></div>
+    </div>
+
+    <ol class="tl">
+      <li><h3>Mappatura</h3><p>Come lavorate davvero, non come raccontate di lavorare.</p></li>
+      <li><h3>Fattibilità</h3><p>Entriamo nei tuoi programmi: si possono collegare? I dati reggono?</p></li>
+      <li><h3>Cosa si costruisce, nero su bianco</h3><p>Una pagina che firmi: cosa si costruisce, entro quando.</p></li>
+      <li><h3>Presentazione</h3><p>Il sistema schermata per schermata, e il manuale per costruirlo.</p></li>
+    </ol>
+
+    <div class="cone-box">
+      <div class="eyebrow center">Perché si progetta prima: la stima si stringe solo guardando dentro</div>
       <div class="cone-wide">
-      <svg viewBox="0 0 900 260" style="width:100%;height:auto;margin-top:26px" role="img" aria-label="Il cono di incertezza del prezzo: dalla stima al buio al prezzo vero">
+      <svg viewBox="0 0 900 260" style="width:100%;height:auto;margin-top:26px" role="img" aria-label="Il cono di incertezza: dalla stima al buio al numero vero">
         <defs>
           <linearGradient id="cone" x1="0" x2="1">
             <stop offset="0" stop-color="#C6A15B" stop-opacity=".05"/>
@@ -448,455 +717,115 @@ footer{padding:54px 0;border-top:1px solid var(--line-soft);color:var(--ink-fain
         <circle cx="450" cy="130" r="6" fill="#EDE8DE"/>
         <circle cx="850" cy="130" r="7" fill="#C6A15B"/>
         <text x="40" y="46" font-family="Helvetica,Arial" font-size="17" font-weight="600" fill="#EDE8DE">Due o tre chiacchiere</text>
-        <text x="40" y="70" font-family="Helvetica,Arial" font-size="16" fill="#A9A296">30.000 – 120.000 €</text>
+        <text x="40" y="70" font-family="Helvetica,Arial" font-size="16" fill="#A9A296">una forbice enorme</text>
         <text x="318" y="206" font-family="Helvetica,Arial" font-size="17" font-weight="600" fill="#EDE8DE">Dopo la Progettazione</text>
-        <text x="318" y="230" font-family="Helvetica,Arial" font-size="16" fill="#A9A296">± 5.000 – 10.000 €</text>
+        <text x="318" y="230" font-family="Helvetica,Arial" font-size="16" fill="#A9A296">una forbice stretta</text>
         <text x="712" y="76" font-family="Helvetica,Arial" font-size="17" font-weight="600" fill="#C6A15B">Firma</text>
-        <text x="712" y="100" font-family="Helvetica,Arial" font-size="16" fill="#A9A296">il prezzo vero</text>
+        <text x="712" y="100" font-family="Helvetica,Arial" font-size="16" fill="#A9A296">il numero vero</text>
       </svg>
       </div>
 
       <div class="cone-narrow">
         <div class="cone-step"><span class="cone-dot"></span>
-          <div><b>Due o tre chiacchiere</b><span class="dim sm">30.000 – 120.000 €</span></div></div>
+          <div><b>Due o tre chiacchiere</b><span class="dim sm">una forbice enorme</span></div></div>
         <div class="cone-step"><span class="cone-dot"></span>
-          <div><b>Dopo la Progettazione</b><span class="dim sm">± 5.000 – 10.000 €</span></div></div>
+          <div><b>Dopo la Progettazione</b><span class="dim sm">una forbice stretta</span></div></div>
         <div class="cone-step is-end"><span class="cone-dot"></span>
-          <div><b class="gold-flat">Firma</b><span class="dim sm">il prezzo vero</span></div></div>
+          <div><b class="gold-flat">Firma</b><span class="dim sm">il numero vero</span></div></div>
       </div>
-      <p class="sm faint center" style="margin-top:14px">Più si guarda dentro l&rsquo;azienda, più la
-        forbice si stringe. È esattamente questo che compri con la Progettazione. Sono forbici sul
-        progetto intero: quanto se ne fa partire subito, e in che ordine, si decide dopo la
-        Progettazione.</p>
+      
     </div>
 
-    <div class="narrow mt-xl">
-      <p class="lede">La Progettazione è il prodotto che rende possibile il prodotto.</p>
-      <p class="dim">E serve gestione di progetto vera, perché è quella che tiene i confini visibili
-        da entrambe le parti: su cosa è compreso, sui tempi, sul modo. Il metodo con cui lo facciamo
-        non è di invenzione nostra, ed è lo stesso con cui si progetta il software nelle aziende
-        serie.</p>
+    <div class="seals3">
+      <div class="seal"><span class="tag">Verdetto</span><h3>Se non si può fare, ci fermiamo e ti restituiamo tutto</h3>
+        <p>Se la fattibilità dice di no, la Progettazione si ferma lì. Il verdetto scritto resta tuo comunque.</p></div>
+      <div class="seal"><span class="tag">Data</span><h3>Se sforiamo la data, il ritardo è a nostro carico</h3>
+        <p>La data di consegna è firmata prima di partire, con la penale scritta nell&rsquo;Accordo.</p></div>
+      <div class="seal"><span class="tag">Tre giorni</span><h3>Il tempo di parlarne con chi decide con te</h3>
+        <p>Tre giorni dalla firma per ripensarci: annulli con un messaggio.</p></div>
     </div>
-  </div>
-</section>
-
-<!-- ═══════════ NON SIAMO UNA SOFTWARE HOUSE ═══════════ -->
-<section class="alt">
-  <div class="wrap">
-    <div class="narrow">
-      <div class="eyebrow">Cosa ci rende diversi</div>
-      <h2 class="mt-m">Non siamo una software house</h2>
-      <hr class="rule">
-      <p class="dim">Le software house sviluppano quello che il cliente chiede. Noi installiamo
-        libertà a vari livelli, e questo è il livello più alto: il Protocollo Automazione portato
-        dove lo standard non arriva. Si innesta a fine protocollo, sulla stessa azienda che
-        conosciamo già.</p>
-      <p class="lede mt-m">Con noi parli con chi il software lo progetta. Non con il commerciale
-        numero sette, che poi riporta a qualcuno che non hai mai visto.</p>
-    </div>
-    <div class="grid g4 mt-l">
-      <div class="card"><h3>Prima il problema di business</h3>
-        <p class="sm dim">Il problema tecnico viene dopo, e quasi sempre si ridimensiona da solo.</p></div>
-      <div class="card"><h3>Ogni funzione pesata</h3>
-        <p class="sm dim">Impatto commerciale e di marketing prima di decidere cosa entra nella
-          prima versione.</p></div>
-      <div class="card"><h3>Progettato per evolvere</h3>
-        <p class="sm dim">Il software cresce a pezzi, senza dover essere rifatto da capo quando
-          l&rsquo;azienda cambia.</p></div>
-      <div class="card"><h3>Non diciamo sì a tutto</h3>
-        <p class="sm dim">Ti diciamo cosa ha senso fare, e cosa conviene lasciare fuori. Anche
-          quando la risposta è che ti conviene comprare una cosa già pronta.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════ I QUATTRO MOTIVI ═══════════ -->
-<section>
-  <div class="wrap">
-    <div class="narrow">
-      <div class="eyebrow">Perché conviene</div>
-      <h2 class="mt-m">Quattro motivi, e per ognuno una cosa che abbiamo fatto in casa</h2>
-    </div>
-
-    <div class="mt-l">
-      <div class="tier"><div class="price" style="font-size:26px">Proprietà<small>e libertà</small></div><div>
-        <p>In affitto chiedi il permesso al padrone di casa. Da proprietario aggiungi un piano, fai
-          la piscina, cambi destinazione d&rsquo;uso. È attraverso la proprietà che un imprenditore
-          costruisce ricchezza.</p>
-        <p class="sm faint">I software per i nostri venditori non facevano quello che serviva, e ce
-          ne siamo costruito uno. Il Quantum Closing System esiste per questo.</p>
-      </div></div>
-
-      <div class="tier"><div class="price" style="font-size:26px">Valore<small>a bilancio</small></div><div>
-        <p>Il software è un bene iscritto. Ogni euro di canone che togli è utile in più, e l&rsquo;utile
-          vale un multiplo nella valutazione dell&rsquo;azienda.</p>
-        <p class="sm faint">Un esempio di calcolo: 24.000 € l&rsquo;anno di canoni, e un software tuo
-          che ne sostituisce 18.000. Al netto di quello che costa tenerlo in piedi restano circa
-          10.000 € l&rsquo;anno di utile in più, che al multiplo tipico di una PMI valgono
-          30.000&ndash;50.000 € di valutazione, più il bene iscritto. E la differenza vera è che quei
-          soldi non spariscono come il canone: restano dentro una cosa che è tua. È un esempio, non
-          una perizia.</p>
-      </div></div>
-
-      <div class="tier"><div class="price" style="font-size:26px">Ore<small>restituite</small></div><div>
-        <p>Le persone che oggi fanno da ponte fra programmi che non si parlano tornano a fare il
-          lavoro per cui le hai assunte.</p>
-        <p class="sm faint">Le ore che passiamo ad aggiornare i clienti su cosa stiamo facendo: con
-          una schermata loro, quelle call restano ma diventano corte, e servono a costruire rapporto
-          invece che a rendicontare.</p>
-      </div></div>
-
-      <div class="tier"><div class="price" style="font-size:26px">Budget<small>già stanziato</small></div><div>
-        <p>Molte aziende ed enti mettono a bilancio ogni anno una cifra per la digitalizzazione, e
-          la spendono senza che il bilancio se ne accorga. Il budget però non basta da solo: servono
-          le competenze e la voglia di starci dietro.</p>
-        <p class="sm faint">È la stessa ragione per cui questa pagina esiste: costruire in casa
-          richiede persone che sappiano farlo e che abbiano voglia di farlo tutti i giorni.</p>
-      </div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════ COME FUNZIONA ═══════════ -->
-<section class="alt">
-  <div class="wrap">
-    <div class="narrow">
-      <div class="eyebrow">Come funziona</div>
-      <h2 class="mt-m">Quattro passaggi, e alla fine il progetto è in mano tua</h2>
-      <hr class="rule">
-      <p class="dim">Il tuo tempo serve soprattutto nei primi due passaggi. Il resto lo facciamo noi
-        e te lo portiamo pronto da guardare.</p>
-    </div>
-    <div class="mt-l">
-      <div class="step"><div class="n">1</div><div>
-        <h3>Mappatura</h3>
-        <p class="dim sm">Dove sei, dove vuoi arrivare, e come lavorate davvero. Non come raccontate
-          di lavorare. <b>Da questo primo incontro esci già con la fotografia scritta del processo e
-          con la prima risposta su cosa si riesce a fare con i programmi che hai.</b></p></div></div>
-
-      <div class="step"><div class="n">2</div><div>
-        <h3>Analisi di fattibilità sui tuoi sistemi</h3>
-        <p class="dim sm">Entriamo nei programmi che usi, verifichiamo se si lasciano collegare e se
-          i dati sono coerenti. Esce il resoconto: si può fare questo, tanto costa, queste sono le
-          difficoltà che incontreremo.</p></div></div>
-
-      <div class="step"><div class="n">3</div><div>
-        <h3>Requisiti e Scope of Work</h3>
-        <p class="dim sm">Le decisioni su architettura, priorità, permessi e logica di business,
-          prese insieme. Poi diventano lo Scope of Work: la pagina che dice esattamente cosa si
-          costruisce, ed è quella che governa la costruzione.</p></div></div>
-
-      <div class="step"><div class="n">4</div><div>
-        <h3>Presentazione e documentazione</h3>
-        <p class="dim sm">Ti mostriamo il sistema schermata per schermata, raccogliamo le modifiche
-          mentre lo guardi, e ti consegniamo il manuale di costruzione completo.</p></div></div>
-    </div>
-    <div class="narrow mt-xl">
-      <p class="lede">Alla fine del percorso hai in mano un progetto chiaro, verificato sui tuoi
-        sistemi e pronto da costruire. Non un&rsquo;idea.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════ IL PREZZO DI NON FARLO ═══════════ -->
-<section>
-  <div class="wrap">
-    <div class="narrow">
-      <div class="eyebrow">Il confronto onesto</div>
-      <h2 class="mt-m">Cosa ti costa ogni anno lasciare le cose come stanno</h2>
-      <hr class="rule">
-      <p class="dim">Prima di guardare il prezzo, vale la pena mettere i numeri dall&rsquo;altra parte.
-        Sono voci che paghi già, e che quasi nessuno somma.</p>
-    </div>
-
-    <div class="mt-l stackwrap">
-      <table class="stack">
-        <thead><tr><th>La voce</th><th>Come si calcola sulla tua azienda</th></tr></thead>
-        <tbody>
-          <tr><td>I canoni che continui a pagare</td>
-            <td>Somma gestionale, CRM, moduli aggiuntivi e utenti extra. Nell&rsquo;esempio di prima sono
-              24.000 € l&rsquo;anno, e non finiscono mai.</td></tr>
-          <tr><td>Le persone che fanno da ponte</td>
-            <td>Prendi le ore a settimana che qualcuno passa a ricopiare dati da un programma
-              all&rsquo;altro, moltiplica per il costo orario e per le settimane dell&rsquo;anno.</td></tr>
-          <tr><td>Il software costruito due volte</td>
-            <td>Quando si parte senza requisiti scritti, si paga una volta per farlo e una volta per
-              rifarlo. La seconda volta costa sempre più della prima.</td></tr>
-          <tr><td>Le decisioni prese in ritardo</td>
-            <td>Il margine che lasci sul tavolo perché il numero lo vedi a mese chiuso invece che
-              mentre puoi ancora intervenire.</td></tr>
-          <tr><td>Quello che non chiedi più</td>
-            <td>Le cose che in azienda avete smesso di chiedere, perché tanto il programma non le fa.
-              È la voce più cara e non compare in nessun bilancio.</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="narrow mt-l">
-      <p class="lede">Dall&rsquo;altra parte ci sono 5.000 €, una volta sola, e alla fine di quelle
-        settimane il progetto è in mano tua.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════ LISTINO ═══════════ -->
-<section class="alt">
-  <div class="wrap">
-    <div class="narrow">
-      <div class="eyebrow">Come si compra</div>
-      <h2 class="mt-m">A moduli, come i mattoncini</h2>
-      <hr class="rule">
-      <p class="dim">Vendiamo <em class="it">pezzi che si incastrano</em>, più grandi o più piccoli a
-        seconda della complessità. Compri il primo, lo usi, e decidi tu quando aggiungere il
-        successivo.</p>
-    </div>
-    <div class="mt-l">
-      <div class="tier"><div class="price">5.000 €<small>Progettazione</small></div><div>
-        <h3>Progettazione Software Strategica</h3>
-        <p class="dim sm">3-5 incontri, l&rsquo;analisi di fattibilità sui tuoi sistemi, i requisiti
-          scritti, lo Scope of Work firmato, la presentazione del sistema con due giri di revisione
-          compresi e la documentazione esecutiva. Tutto incluso.</p>
-        <p class="dim sm" style="margin-top:10px">5.000 € + IVA, alla firma dell&rsquo;Accordo di
-          Progettazione. Si parte a pagamento ricevuto. Se preferisci in due volte: metà alla firma,
-          metà al secondo incontro.</p>
-      </div></div>
-
-      <div class="tier"><div class="price" style="font-size:26px">Dopo<small>la Progettazione</small></div><div>
-        <h3>I moduli, e come si tiene in piedi</h3>
-        <p class="dim sm">Un modulo è un pezzo del sistema che funziona da solo e si incastra con
-          gli altri. Quelli di base servono la prima volta e si comprano una volta sola; quelli su
-          misura li scegli dal piano che esce dalla Progettazione, nell&rsquo;ordine che conviene a te.</p>
-        <p class="sm gold-flat" style="margin-top:10px"><b style="color:inherit">Il prezzo di ogni
-          modulo esce dalla Progettazione.</b> Prima non è conoscibile: dipende da cosa troviamo
-          dentro i tuoi sistemi e da cosa decidi che ci deve stare. Un numero dato prima di quel
-          lavoro è un numero dato al buio.</p>
-        <p class="dim sm" style="margin-top:10px">Dal secondo anno c&rsquo;è il Mantenimento &amp;
-          Evoluzione: sicurezza, aggiornamenti, infrastruttura e correzioni. È una voce scritta nel
-          contratto di costruzione, con il suo numero, che vedi insieme al prezzo dei moduli. Le
-          funzioni nuove non stanno lì dentro: sono moduli, e si prezzano a parte.</p>
-      </div></div>
-    </div>
-    <div class="narrow mt-l">
-      <p class="sm faint">Vuoi aggiungere qualcosa? Compri un modulo. Non c&rsquo;è altro da comprare, e
-        verso di noi non ci sono canoni mensili. Lo spazio dove gira il software è intestato a te e
-        lo paghi tu, direttamente al fornitore: non ci passa dalle mani, e resta tuo comunque
-        vada.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════ GARANZIE ═══════════ -->
-<section>
-  <div class="wrap">
-    <div class="narrow">
-      <div class="eyebrow">Come ti proteggiamo</div>
-      <h2 class="mt-m">Tre garanzie scritte, con dentro una data</h2>
-      <hr class="rule">
-      <p class="dim">Una garanzia senza una scadenza e senza un numero è una frase di cortesia.
-        Queste hanno tutte e due le cose, e valgono dal momento in cui firmi.</p>
-    </div>
-
-    <div class="grid g3 mt-l">
-      <div class="seal">
-        <span class="tag">Verdetto</span>
-        <h3>Se non si può fare, te lo diciamo e non paghi</h3>
-        <p class="formula">Se in qualsiasi momento prima della consegna concludiamo che quello che
-          vuoi non è fattibile sui tuoi sistemi, ci fermiamo e ti restituiamo l&rsquo;intera cifra. Il
-          verdetto scritto &mdash; cosa si può fare, cosa no e perché &mdash; resta tuo comunque.</p>
-        <p class="sm dim">Se invece è fattibile ma non ti conviene, te lo diciamo lo stesso: ci
-          fermiamo, il verdetto resta tuo, e ti restituiamo tutto meno le giornate già passate dentro
-          i tuoi programmi, che sono 1.500 €. In entrambi i casi ti risparmi un progetto che sarebbe
-          partito storto.</p>
-      </div>
-
-      <div class="seal">
-        <span class="tag">Data</span>
-        <h3>Se sforiamo la data, il ritardo lo paghiamo noi</h3>
-        <p class="formula">La data di consegna è scritta e firmata prima che tu versi un euro. Se la
-          superiamo, ogni settimana di ritardo vale 1.000 €, fino a 3.000: te li rimborsiamo oppure
-          li scali dal primo modulo, e scegli tu quale delle due.</p>
-        <p class="sm dim">Il conteggio parte dal giorno in cui abbiamo in mano gli accessi ai tuoi
-          sistemi, e si ferma nei giorni in cui la palla è dalla tua parte &mdash; un incontro
-          rinviato, un accesso che non arriva. Ogni sospensione te la scriviamo il giorno stesso. Per
-          il resto la data la fissiamo noi sapendo quanto lavoro c&rsquo;è, e il ritardo è responsabilità
-          nostra.</p>
-      </div>
-
-      <div class="seal">
-        <span class="tag">Tre giorni</span>
-        <h3>Il tempo di parlarne con chi decide con te</h3>
-        <p class="formula">Hai tre giorni dalla firma per parlarne con il socio, con la famiglia o
-          con chi ti pare. Se ti dicono di aspettare, annulli con un messaggio e ti restituiamo
-          tutto.</p>
-        <p class="sm dim">Nessuna telefonata di recupero, nessuna domanda. Le decisioni da 5.000 €
-          si prendono con calma, e chi decide con te ha diritto a dire la sua.</p>
-      </div>
-    </div>
-
-    <p class="sm faint mt-l narrow center">Sulla Progettazione garantiamo così perché la consegniamo
-      noi, dall&rsquo;inizio alla fine. Sui moduli le garanzie si scrivono nel contratto di costruzione,
-      dopo che l&rsquo;analisi di fattibilità ha detto cosa c&rsquo;è dentro davvero.</p>
-  </div>
-</section>
-
-<!-- ═══════════ SCARSITÀ ═══════════ -->
-<section class="alt">
-  <div class="wrap narrow">
-    <div class="scarce">
-      <div class="big">2</div>
-      <div>
-        <div class="eyebrow">Quanti ne prendiamo</div>
-        <h3 class="mt-s">Due Progettazioni alla volta, e una costruzione alla volta</h3>
-        <p class="dim sm mt-s">È la capacità vera di questo reparto. Chi arriva terzo entra in lista
-          e lo sa subito, con una data. Preferiamo dirtelo adesso invece di prendere il lavoro e
-          allungare i tempi a chi ha già firmato.</p>
-        <p class="dim sm">Chi progetta il tuo software è la stessa persona che lo segue fino alla
-          consegna, e resta il tuo referente anche dopo. E perché non dipenda da una faccia sola:
-          alla consegna di ogni modulo ti lasciamo il codice sorgente, il manuale di costruzione e le
-          credenziali. Il progetto è riprendibile da chiunque, in qualsiasi momento, anche senza di
-          noi.</p>
-      </div>
-    </div>
+    <div class="cta-mid"><a class="btn" href="#candidati">Chiedi la tua analisi</a></div>
   </div>
 </section>
 
 <!-- ═══════════ PER CHI ═══════════ -->
-<section>
+<section class="alt">
   <div class="wrap">
     <div class="narrow center">
-      <div class="eyebrow">Prima di candidarti</div>
+      <div class="eyebrow">Prima di scriverci</div>
       <h2 class="mt-m">Per chi è, e per chi non è</h2>
     </div>
     <div class="split mt-xl">
       <div>
         <h3 class="gold-flat">È per te se</h3>
         <ul class="list mt-m">
-          <li>Hai un&rsquo;azienda strutturata, con più reparti e più programmi che non si parlano fra loro.</li>
-          <li>Hai già capito che <b>far costruire senza un progetto</b> è il modo più caro di arrivarci.</li>
-          <li>Vuoi un progetto solido da far realizzare internamente, o da affidare quando deciderai tu.</li>
-          <li>Hai già un budget per la digitalizzazione e stai cercando a chi darlo.</li>
-          <li>Sei a fine Protocollo Automazione, e ora stai chiedendo cose che nessuno standard può
-            fare al posto tuo. Il protocollo ti ha portato al punto in cui questa domanda ha senso.</li>
-          <li>Ti sei già costruito qualcosa da solo o con l&rsquo;AI, e adesso serve renderlo serio.</li>
+          <li>Hai un&rsquo;azienda avviata e senti che si lavora ancora troppo a mano.</li>
+          <li>Perdi contatti o clienti perché nessuno risponde in tempo.</li>
+          <li>Hai più programmi che non si parlano fra loro.</li>
+          <li>Vuoi usare l&rsquo;AI ma non sai da dove partire, o il tuo team non la usa.</li>
+          <li>Hai già automatizzato le basi e ti servono cose che i programmi standard non fanno.</li>
         </ul>
       </div>
       <div>
         <h3 class="faint">Non è per te se</h3>
         <ul class="list no mt-m">
-          <li>Cerchi soltanto qualcuno che scriva codice su specifiche già decise.</li>
-          <li>Vuoi una risposta con un prezzo definitivo dopo due chiacchiere.</li>
+          <li>Cerchi un programma magico che fa tutto senza che tu ci metta la testa.</li>
+          <li>Vuoi una risposta definitiva dopo due chiacchiere.</li>
           <li>Cerchi la soluzione più economica invece della più solida.</li>
-          <li>Non puoi mettere sul tavolo i 3-5 incontri che servono: la parte tecnica la facciamo
-            noi, ma come si lavora in casa tua lo sai soltanto tu.</li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ═══════════ OBIEZIONI ═══════════ -->
-<section class="alt">
+<!-- ═══════════ DOMANDE ═══════════ -->
+<section>
   <div class="wrap narrow">
     <div class="eyebrow">Le domande che ci fanno sempre</div>
     <h2 class="mt-m">Le risposte, senza giri</h2>
     <div class="mt-l">
-
-      <div class="faq"><h3>Me lo sto già costruendo da solo con l&rsquo;AI, e in parte funziona.</h3>
-        <p class="dim sm">Succede sempre più spesso, ed è un buon segno: vuol dire che sai già come
-          deve funzionare, e questa è la parte che di solito manca. La schermata oggi la fa
-          chiunque. Quello che resta fuori è il pezzo noioso: utenti e permessi diversi per ruolo,
-          un database che regge quando i dati crescono, la sicurezza, la messa online, e qualcuno
-          che lo tiene in piedi quando tu sei in ferie. Quel pezzo lì è il nostro mestiere, e il
-          lavoro che hai già fatto ci fa risparmiare tempo. Sulla Progettazione la differenza è
-          un&rsquo;altra: l&rsquo;AI ti scrive quello che le racconti. Il resoconto di fattibilità nasce da
-          dentro i tuoi programmi, con le tue credenziali, e ti dice anche di no &mdash; con una data
-          di consegna e una firma sotto.</p></div>
-
+      <div class="faq"><h3>Uso già l&rsquo;AI da solo, e in parte funziona.</h3>
+        <p class="dim sm">Ottimo segno: sai già cosa ti serve. Quello che di solito manca è il pezzo
+          noioso: collegarla ai tuoi programmi, farla usare a tutto il team, renderla sicura e tenerla
+          in piedi quando tu sei in ferie. Quel pezzo è il nostro mestiere.</p></div>
       <div class="faq"><h3>Se esiste già una cosa pronta, non conviene comprare quella?</h3>
-        <p class="dim sm">Se esiste e ti fa il grosso di quello che serve, sì, e te lo diciamo noi
-          durante l&rsquo;analisi: ti risparmi la cifra e ti aiutiamo a sceglierla. Succede. Il resto
-          delle volte il programma pronto ti chiede di lavorare a modo suo, e a fine anno ti accorgi
-          che hai pagato per adattarti.</p></div>
-
+        <p class="dim sm">Se fa il grosso di quello che serve, sì, e te lo diciamo noi nell&rsquo;Analisi.
+          Succede. Il resto delle volte il programma pronto ti chiede di lavorare a modo suo.</p></div>
       <div class="faq"><h3>Dove stanno i miei dati, e chi li vede?</h3>
-        <p class="dim sm">Lo spazio dove gira il software è intestato a te, con le tue credenziali,
-          e resta tuo anche se un domani cambi fornitore. Dentro il sistema decidi tu chi vede cosa:
-          si creano utenti per ruolo, e non tutto è visibile a tutti. Chi accede da fuori ufficio lo
-          fa con il suo profilo, non con una password condivisa.</p></div>
-
-      <div class="faq"><h3>Costa più di un abbonamento.</h3>
-        <p class="dim sm">Il canone non finisce mai e non lascia niente. Qui alla fine c&rsquo;è un bene
-          che resta, e che cresce di valore ogni volta che ci aggiungi un pezzo.</p></div>
-
-      <div class="faq"><h3>Quanto ci vuole?</h3>
-        <p class="dim sm">La Progettazione si chiude in settimane, e la data esatta è scritta
-          sull&rsquo;Accordo di Progettazione prima che tu versi un euro. La decisione sul progetto
-          grande può prendere mesi, ed è
-          il ritmo normale di questo mercato: nel frattempo hai già in mano il progetto, e vale
-          comunque.</p></div>
-
-      <div class="faq"><h3>E se non è come me lo immaginavo?</h3>
-        <p class="dim sm">È il motivo per cui esiste la Progettazione. Il sistema lo guardiamo
-          insieme prima che venga scritta una riga di codice, e le modifiche entrano nei requisiti
-          mentre siamo ancora seduti al tavolo, quando cambiare idea costa zero. Il disegno grafico
-          definitivo, schermata per schermata, arriva dopo: fa parte della prima fase della
-          costruzione e si paga col primo modulo. Prima di allora sarebbe lavoro che ti facciamo
-          pagare due volte.</p></div>
-
-      <div class="faq"><h3>Chi me lo mantiene fra tre anni?</h3>
-        <p class="dim sm">Il mantenimento è una voce scritta nel contratto di costruzione, con il
-          suo numero, dal secondo anno: non è una promessa a voce, è una riga che leggi e firmi
-          insieme al prezzo dei moduli. E se un domani vuoi portarlo altrove: i tuoi dati e tutto
-          quello che è stato costruito su misura per te sono tuoi. La base tecnica su cui gira te la licenziamo per sempre, in modo irrevocabile e
-          trasferibile &mdash; cambi fornitore e il software continua a funzionare, e resta tuo da
-          usare.</p></div>
-
-      <div class="faq"><h3>Posso fermarmi dopo la Progettazione?</h3>
-        <p class="dim sm">Puoi. La documentazione è tua e la puoi far costruire a chi vuoi: non ti
-          leghiamo a noi, e questo vale anche come garanzia. Detto questo: chi arriva in fondo
-          all&rsquo;analisi ha davanti il piano dei moduli e sa da quale partire, ed è una posizione
-          diversa da quella in cui è entrato.</p></div>
-
-      <div class="faq"><h3>Ho già speso per software che non usa nessuno.</h3>
-        <p class="dim sm">Quasi sempre perché nessuno aveva scritto cosa era compreso nel prezzo, né
-          chi decideva quando una cosa era finita. Qui quel documento esiste &mdash; è l&rsquo;Accordo di
-          Progettazione &mdash; lo firmi prima di partire, e i confini si vedono da entrambe le
-          parti.</p></div>
-
+        <p class="dim sm">Gli spazi dove girano i sistemi sono intestati a te e restano tuoi anche se
+          cambi fornitore. Dentro decidi tu chi vede cosa, con un profilo per ogni persona.</p></div>
+      <div class="faq"><h3>Posso fermarmi dopo l&rsquo;Analisi?</h3>
+        <p class="dim sm">Sì. Il piano è tuo e puoi farlo realizzare a chi vuoi, anche al tuo team.
+          Non ti leghiamo a noi.</p></div>
     </div>
   </div>
 </section>
 
 <!-- ═══════════ CTA ═══════════ -->
-<section id="candidati">
+<section class="alt" id="candidati">
   <div class="wrap narrow center">
     <div class="eyebrow">Il primo passo</div>
-    <h2 class="mt-m">Vuoi capire se ha senso <span class="gold">per la tua azienda</span>?</h2>
-    <p class="lede mt-m dim">Una conversazione di 45 minuti con chi progetta il software, non con un
-      commerciale. Ne esci con una risposta chiara: si può fare e vale la pena, oppure no e ti
-      diciamo il motivo. In entrambi i casi il tempo lo abbiamo speso bene.</p>
-    <p class="sm faint mt-s">Restano due posti di Progettazione per settembre. Ti rispondiamo in
-      giornata.</p>
-
-    <form method="post" action="#" style="text-align:left">
+    <h2 class="mt-m">Chiedi la tua <span class="gold">analisi</span></h2>
+    <p class="lede mt-m dim">Lasciaci i tuoi contatti. Il nostro assistente ti scrive subito su
+      WhatsApp, ti fa due domande e fissiamo una prima chiamata di 15 minuti per capire se l&rsquo;Analisi fa per te.</p>
+    <p class="sm faint mt-s">Restano due posti per <span class="mese">questo mese</span>.</p>
+    <form id="candidatura" style="text-align:left" novalidate>
       <div class="grid g2">
-        <div><label for="nome">Nome e cognome</label><input id="nome" name="nome" type="text" required></div>
-        <div><label for="azienda">Azienda</label><input id="azienda" name="azienda" type="text" required></div>
+        <div><label for="nome">Nome (obbligatorio)</label><input id="nome" name="nome" type="text" autocomplete="given-name" required></div>
+        <div><label for="cognome">Cognome (obbligatorio)</label><input id="cognome" name="cognome" type="text" autocomplete="family-name" required></div>
       </div>
       <div class="grid g2">
-        <div><label for="email">Email</label><input id="email" name="email" type="email" required></div>
-        <div><label for="tel">Telefono</label><input id="tel" name="tel" type="tel"></div>
+        <div><label for="email">Email (obbligatoria)</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+        <div><label for="tel">Telefono WhatsApp (obbligatorio)</label><input id="tel" name="tel" type="tel" autocomplete="tel" placeholder="+39 333 123 4567" required></div>
       </div>
-      <div><label for="cosa">Cosa vorresti che il software facesse, e che oggi non riesci a fare</label>
-        <textarea id="cosa" name="cosa" required></textarea></div>
-      <div><label for="oggi">Che programmi usate oggi</label><input id="oggi" name="oggi" type="text"></div>
       <div class="consent">
         <input id="consenso" name="consenso" type="checkbox" required>
         <label for="consenso">Ho letto l&rsquo;<a href="/privacy-policy">informativa privacy</a> e
-          acconsento al trattamento dei miei dati per essere ricontattato su questa richiesta. I dati
-          non vengono ceduti a terzi, e li puoi far cancellare quando vuoi.</label>
+          acconsento a essere ricontattato, anche su WhatsApp, per questa richiesta. I dati non
+          vengono ceduti a terzi, e li puoi far cancellare quando vuoi.</label>
       </div>
-      <div class="center mt-s"><button class="btn" type="submit">Chiedi uno dei due posti</button></div>
+      <p class="form-err" id="form-err" role="alert" hidden></p>
+      <div class="center mt-s"><button class="btn" type="submit">Chiedi la tua analisi</button></div>
     </form>
   </div>
 </section>
@@ -904,9 +833,8 @@ footer{padding:54px 0;border-top:1px solid var(--line-soft);color:var(--ink-fain
 <footer>
   <div class="wrap center">
     <div class="eyebrow">Marketing Genius</div>
-    <p class="sm faint mt-s">Quantum Systems Custom · Progettazione e costruzione di software su misura</p>
-    <p class="xs faint mt-s">Il prezzo della Progettazione è al netto dell&rsquo;IVA. Gli esempi di
-      calcolo sono esempi, non perizie.</p>
+    <p class="sm faint mt-s">Quantum Systems Custom · Consulenze, formazione AI e sistemi su misura</p>
+    <p class="xs faint mt-s">Gli esempi di calcolo sono esempi, non perizie.</p>
     <p class="xs faint mt-s">[RAGIONE SOCIALE DA COMPLETARE] &middot; P.IVA [DA COMPLETARE] &middot;
       [SEDE LEGALE DA COMPLETARE]</p>
     <p class="xs faint mt-s"><a href="/privacy-policy">Privacy policy</a> &middot;
@@ -916,11 +844,15 @@ footer{padding:54px 0;border-top:1px solid var(--line-soft);color:var(--ink-fain
 
 <!-- barra fissa: compare dopo il primo schermo, unica funzione la candidatura -->
 <div id="bar" aria-hidden="true">
-  <span>Due posti di Progettazione per settembre</span>
-  <a class="btn" href="#candidati">Chiedi il tuo posto</a>
+  <span>Due posti per <span class="mese">questo mese</span></span>
+  <a class="btn" href="#candidati" tabindex="-1">Chiedi la tua analisi</a>
 </div>
 
 <script>
+/* mese corrente, in italiano, ovunque ci sia .mese */
+(function(){var m=["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","agosto","settembre","ottobre","novembre","dicembre"][new Date().getMonth()];
+document.querySelectorAll(".mese").forEach(function(e){e.textContent=m;});})();
+
 (function(){
   var bar=document.getElementById('bar'),cta=document.getElementById('candidati');
   if(!bar||!cta)return;
@@ -929,11 +861,37 @@ footer{padding:54px 0;border-top:1px solid var(--line-soft);color:var(--ink-fain
     var end=cta.getBoundingClientRect().top+y-window.innerHeight;
     var on=y>700&&y<end;
     bar.classList.toggle('show',on);
-    bar.setAttribute('aria-hidden',on?'false':'true');
+    bar.setAttribute('aria-hidden',on?'false':'true');var a=bar.querySelector('a');if(a)a.tabIndex=on?0:-1;
   }
   window.addEventListener('scroll',tick,{passive:true});
   window.addEventListener('resize',tick);
   tick();
+})();
+</script>
+
+<script>
+/* invio candidatura: valida, manda al webhook (da collegare), poi pagina di ringraziamento.
+   I dati personali NON vanno nell'URL: il nome passa in sessionStorage. */
+var WEBHOOK_URL = "https://services.leadconnectorhq.com/hooks/HAebuxOD2soRBu1QMCXj/webhook-trigger/b62d441e-2a2c-44f3-9adf-a9878b594e18"; /* GHL MG (Allinners LLC) · WF_Landing_QSC_Analisi, in BOZZA: finché non è pubblicato le richieste arrivano ma non partono */
+(function(){
+  var f=document.getElementById('candidatura'); if(!f) return;
+  var err=document.getElementById('form-err');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var bad=[];
+    ['nome','cognome','email','tel'].forEach(function(id){var el=f.elements[id];el.classList.remove('bad');el.removeAttribute('aria-invalid');el.setAttribute('aria-describedby','form-err');
+      var v=(el.value||'').trim(); if(!v||(id==='email'&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v))||(id==='tel'&&v.replace(/\D/g,'').length<8)){bad.push(el);el.classList.add('bad');el.setAttribute('aria-invalid','true');}});
+    if(!f.elements.consenso.checked) bad.push(f.elements.consenso);
+    if(bad.length){err.textContent='Controlla i campi evidenziati: servono nome, cognome, email, un numero WhatsApp valido e il consenso.';err.hidden=false;bad[0].focus();return;}
+    err.hidden=true;
+    var data={nome:f.elements.nome.value.trim(),cognome:f.elements.cognome.value.trim(),email:f.elements.email.value.trim(),telefono:f.elements.tel.value.trim(),fonte:'landing-qsc',consenso:true};
+    try{sessionStorage.setItem('qsc_nome',data.nome);}catch(_){}
+    var go=function(){window.location.href='grazie.html';};
+    if(!WEBHOOK_URL){go();return;}
+    var btn=f.querySelector('button[type=submit]');btn.disabled=true;
+    var fail=function(){btn.disabled=false;err.textContent='Non siamo riusciti a inviare la richiesta. Riprova tra un minuto.';err.hidden=false;};
+    fetch(WEBHOOK_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}).then(function(r){if(r.ok)go();else fail();},fail);
+  });
 })();
 </script>
 
