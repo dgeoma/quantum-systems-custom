@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Vista per la chiamata strategica: non indicizzare, nessun tracciamento, nessun modulo. -->
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Quantum Systems Custom · Come continuare</title>
+<meta name="description" content="Dopo il protocollo: tre modi per continuare con Marketing Genius.">
+<meta name="theme-color" content="#0B0B0C">
+<style>
+/* ══════════════════════════════════════════════════════════
+   Quantum Systems Custom · vista per la chiamata strategica
+   Sette schermi, uno per pezzo. Tutto in rem: ogni schermo
+   si adatta all'altezza della finestra come una diapositiva.
+   Palette e caratteri: gli stessi della pagina pubblica.
+   ══════════════════════════════════════════════════════════ */
+:root{
+  --bg:#0B0B0C; --ink:#EDE8DE; --ink-dim:#B4AD9F; --ink-faint:#7C766B;
+  --gold:#C6A15B; --gold-lo:#8A6A32; --gold-hi:#F3DF9A;
+  --line:rgba(198,161,91,.28); --line-soft:rgba(237,232,222,.12);
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --head:3.1rem;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{font-size:clamp(13px,1.78vh + .2vw,23px);scroll-behavior:smooth;scroll-snap-type:y proximity;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:1rem;line-height:1.5;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  background-image:radial-gradient(90% 40% at 50% -6%,rgba(198,161,91,.10),rgba(0,0,0,0) 62%);background-attachment:fixed}
+.wrap{max-width:64rem;margin:0 auto;padding:0 1.6rem;width:100%}
+
+/* testata con il menu dei sette schermi */
+header{position:fixed;top:0;left:0;right:0;height:var(--head);z-index:20;background:rgba(11,11,12,.92);
+  border-bottom:1px solid var(--line-soft);display:flex;align-items:center}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;max-width:none}
+.marca{font-size:.64rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);white-space:nowrap}
+nav{display:flex;gap:.2rem;flex-wrap:nowrap;min-width:0}
+nav a{font-size:.72rem;color:var(--ink-dim);text-decoration:none;padding:.42rem .7rem;border:1px solid transparent;white-space:nowrap}
+nav a b{font-family:var(--serif);font-weight:600;color:var(--gold);margin-right:.35rem}
+nav a:hover{color:var(--ink)}
+nav a.on{color:var(--ink);border-color:var(--line);background:rgba(198,161,91,.08)}
+nav a:focus-visible{outline:2px solid var(--gold-hi);outline-offset:2px}
+
+section{min-height:100vh;display:flex;align-items:center;padding:calc(var(--head) + 1.15rem) 0 1.35rem;
+  border-top:1px solid var(--line-soft);scroll-snap-align:start;position:relative}
+section:first-of-type{border-top:0}
+section.alt{background:linear-gradient(180deg,#121214 0%,#0A0A0B 100%)}
+
+h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.015em}
+h1{font-size:3.3rem;line-height:1.06}
+h2{font-size:2.55rem;line-height:1.1}
+h3{font-size:1.32rem;line-height:1.2;letter-spacing:-.005em}
+.gold{background:linear-gradient(180deg,var(--gold-hi) 0%,var(--gold) 45%,var(--gold-lo) 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.lede{font-size:1.2rem;line-height:1.45;color:var(--ink);max-width:48rem;margin-top:.75rem}
+.dim{color:var(--ink-dim)}
+b,strong{font-weight:600;color:#fff}
+.testa{display:flex;align-items:center;gap:.9rem;flex-wrap:wrap}
+.chi{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#0B0B0C;
+  background:linear-gradient(135deg,#E8D08A,#A8843F);padding:.3rem .65rem}
+h2{margin-top:.7rem}
+
+/* le quattro righe: tu · noi · ti resta · cosa cambia */
+.due{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center;margin-top:1.35rem}
+.due.rep{grid-template-columns:.84fr 1.16fr;gap:2.2rem}
+.due.sw{grid-template-columns:.94fr 1.06fr;gap:2rem}
+.righe{display:grid;gap:0}
+.riga{display:grid;grid-template-columns:7.4rem 1fr;gap:1.1rem;padding:.8rem 0;border-top:1px solid var(--line-soft);align-items:baseline}
+.riga:last-child{border-bottom:1px solid var(--line-soft)}
+.riga dt{font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-faint)}
+.riga dd{font-size:1.04rem;line-height:1.42;color:var(--ink)}
+.riga.esito{background:linear-gradient(90deg,rgba(198,161,91,.12),rgba(198,161,91,0));border-top-color:var(--line);
+  padding-left:.9rem;margin-left:-.9rem;border-left:2px solid var(--gold)}
+.riga.esito dt{color:var(--gold)}
+.riga.esito dd{color:#fff}
+.piede{display:flex;justify-content:space-between;gap:1.5rem;align-items:baseline;flex-wrap:wrap;margin-top:1.05rem}
+.parti{font-family:var(--serif);font-style:italic;font-size:1.16rem;color:var(--ink)}
+.parti b{font-style:normal;font-family:var(--sans);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-right:.6rem}
+.nota{font-size:.84rem;color:var(--ink-dim)}
+
+/* 1 · il percorso: scala a tre gradini su un asse «tu ↔ noi» */
+.percorso{display:grid;grid-template-columns:11rem 2.4rem 1fr;gap:0;align-items:end;margin-top:2.2rem}
+.oggi{border:1px solid var(--line-soft);background:rgba(237,232,222,.04);padding:1.2rem 1.1rem;align-self:end}
+.oggi .eyebrow{color:var(--ink-faint)}
+.oggi b{display:block;font-family:var(--serif);font-size:1.3rem;line-height:1.15;margin-top:.5rem;color:var(--ink)}
+.oggi span{display:block;font-size:.84rem;color:var(--ink-dim);margin-top:.45rem}
+.freccia{align-self:end;height:1px;background:var(--gold);margin:0 .35rem 2.9rem;position:relative}
+.freccia:after{content:"";position:absolute;right:-1px;top:-.24rem;border:.25rem solid transparent;border-left:.4rem solid var(--gold)}
+.scala{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;align-items:end}
+.gradino{display:flex;flex-direction:column;justify-content:flex-start;text-decoration:none;color:inherit;
+  border:1px solid var(--line);border-top:2px solid var(--gold);background:rgba(237,232,222,.035);padding:1.25rem 1.2rem 1.15rem;
+  transition:background .18s ease}
+.gradino:hover{background:rgba(198,161,91,.09)}
+.gradino:focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px}
+.gradino.g1{min-height:13.4rem}.gradino.g2{min-height:16.4rem}.gradino.g3{min-height:19.4rem}
+.gradino .n{font-family:var(--serif);font-size:1.9rem;color:var(--gold);line-height:1}
+.gradino h3{margin-top:.55rem;font-size:1.42rem}
+.gradino p{font-size:1rem;line-height:1.4;color:var(--ink-dim);margin-top:.5rem}
+.gradino .lavora{margin-top:auto;padding-top:1rem;font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.asse{grid-column:3;display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:.9rem;
+  font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-faint)}
+.asse i{flex:1;height:1px;background:linear-gradient(90deg,var(--ink-faint),var(--gold))}
+
+/* 2 · esempio di report dell'Analisi */
+.report{border:1px solid var(--line);background:#F3EFE6;color:#1d1b18;padding:1rem 1.3rem .85rem;position:relative;box-shadow:0 1.6rem 3.2rem rgba(0,0,0,.45)}
+.report:before{content:"";position:absolute;top:0;left:0;right:0;height:.22rem;background:linear-gradient(90deg,#A8843F,#E8D08A,#A8843F)}
+.report .rh{display:flex;justify-content:space-between;gap:.7rem;font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#8A6A32}
+.report h4{font-family:var(--serif);font-size:1.3rem;font-weight:600;margin-top:.4rem;line-height:1.15}
+.report .lab{font-size:.68rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#8A6A32;margin-top:.58rem}
+.report .diag{display:flex;justify-content:space-between;gap:.8rem;align-items:baseline;border-bottom:1px solid #d9d1c0;padding:.35rem 0 .55rem}
+.report .diag p{font-size:.82rem;line-height:1.38;color:#3a352d}
+.report .diag b{font-family:var(--serif);font-size:1.4rem;color:#7a2e1f;white-space:nowrap;font-weight:600}
+.report table{width:100%;border-collapse:collapse;margin-top:.2rem;font-size:.82rem}
+.report th{text-align:left;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:#7b7366;padding:.3rem .45rem .3rem 0;font-weight:700}
+.report td{padding:.32rem .45rem .32rem 0;border-top:1px solid #e2dbcc;vertical-align:top;color:#2c2924}
+.report td.gain{color:#4d5a2a;font-weight:700;white-space:nowrap}
+.report td.bef{color:#8b3a2a}
+.report .plan{display:grid;grid-template-columns:repeat(3,1fr);gap:.4rem;margin-top:.4rem}
+.report .plan div{background:#e9e2d2;padding:.42rem .55rem;font-size:.8rem;line-height:1.3;color:#3a352d}
+.report .plan b{display:block;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:#8A6A32;margin-bottom:.15rem}
+.report .stamp{margin-top:.55rem;font-size:.7rem;color:#8b8373;font-style:italic}
+
+/* 3 · scala delle abitudini: formazione e affiancamento */
+.abitudini{border:1px solid var(--line-soft);background:rgba(0,0,0,.35);padding:1.4rem 1.3rem 1.2rem}
+.abitudini .tit{font-size:.72rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);text-align:center}
+.pioli{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;align-items:end;margin-top:1.3rem}
+.piolo{border:1px solid var(--line);border-top:2px solid var(--gold-lo);background:rgba(237,232,222,.04);
+  display:flex;flex-direction:column;justify-content:flex-end;padding:.6rem .55rem;font-family:var(--serif);font-size:1rem;line-height:1.15;color:var(--ink)}
+.piolo small{display:block;font-family:var(--sans);font-size:.66rem;font-weight:700;letter-spacing:.14em;color:var(--ink-faint);margin-bottom:.3rem}
+.piolo.p1{height:4.6rem}.piolo.p2{height:7rem}.piolo.p3{height:9.4rem}
+.piolo.p4{height:11.8rem;border-top-color:var(--gold);background:rgba(198,161,91,.14);color:#fff}
+.piolo.p4 small{color:var(--gold)}
+.fasce{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;margin-top:.7rem}
+.fascia{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-align:center;padding:.5rem .3rem;border-top:1px solid var(--ink-faint);color:var(--ink-dim)}
+.fascia.f{grid-column:1 / span 3}
+.fascia.a{grid-column:4;border-top-color:var(--gold);color:var(--gold)}
+.abitudini .cap{font-size:.84rem;color:var(--ink-dim);text-align:center;margin-top:.8rem}
+
+/* 4 · i sette punti: due già attivi, cinque da accendere */
+.sette{list-style:none;display:grid;grid-template-columns:repeat(7,1fr);gap:0;margin-top:1.5rem;position:relative}
+.sette:before{content:"";position:absolute;left:7%;right:7%;top:1.25rem;height:1px;background:linear-gradient(90deg,var(--ink-faint) 0 22%,var(--gold) 30% 100%)}
+.sette li{position:relative;padding:0 .45rem;text-align:center;display:flex;flex-direction:column;align-items:center}
+.sette .dot{width:2.5rem;height:2.5rem;border-radius:50%;margin:0 auto;border:1px solid var(--gold);background:#0B0B0C;
+  display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:1.1rem;color:var(--gold);position:relative;z-index:1}
+.sette .st{font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint);margin-top:.8rem}
+.sette .leak{font-size:.82rem;color:var(--ink-dim);margin-top:.4rem;line-height:1.36;min-height:3.4rem}
+.sette .sys{align-self:stretch;margin-top:.6rem;border-top:1px solid var(--line);padding-top:.6rem;font-family:var(--serif);font-size:1.06rem;color:#fff;line-height:1.18}
+.sette .sys small{display:block;font-family:var(--sans);font-size:.8rem;color:var(--gold);margin-top:.35rem;line-height:1.32;padding-bottom:.7rem}
+.sette li.attivo .sys{padding-bottom:.7rem}
+.sette .stato{display:inline-block;margin-top:auto;font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:.24rem .5rem;
+  color:#0B0B0C;background:linear-gradient(135deg,#E8D08A,#A8843F)}
+.sette li.attivo .dot{border-color:var(--ink-faint);color:var(--ink-faint);background:#151516}
+.sette li.attivo .sys{color:var(--ink-dim);border-top-color:var(--line-soft)}
+.sette li.attivo .sys small{color:var(--ink-faint)}
+.sette li.attivo .stato{background:none;color:var(--ink-faint);border:1px solid var(--ink-faint)}
+.sette-nota{margin-top:1.15rem;border:1px solid var(--line);background:linear-gradient(180deg,rgba(198,161,91,.10),rgba(198,161,91,.02));padding:.95rem 1.2rem;
+  display:flex;justify-content:space-between;gap:1.6rem;align-items:center;flex-wrap:wrap}
+.sette-nota p{font-size:.92rem;color:var(--ink-dim);max-width:37rem}
+
+/* 5 · prima / dopo */
+.pd{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.pd .box{border:1px solid var(--line-soft);background:rgba(0,0,0,.35);padding:.9rem .8rem .8rem}
+.pd .box.after{border-color:var(--line)}
+.pd .box .eyebrow{text-align:center;display:block}
+.pd svg{width:100%;height:auto;display:block;margin-top:.4rem}
+.pd .cap{font-size:.82rem;color:var(--ink-dim);text-align:center;margin-top:.4rem;line-height:1.35}
+
+/* 6 · tre sistemi già costruiti */
+.prove{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-top:1.9rem}
+.shot{border:1px solid var(--line);background:rgba(237,232,222,.03);display:flex;flex-direction:column}
+.shot .quadro{aspect-ratio:16/10;background:#0e0e10;border-bottom:1px solid var(--line-soft);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block}
+.shot .ingr{all:unset;display:block;width:100%;height:100%;cursor:zoom-in}
+.shot .ingr:focus-visible{outline:2px solid var(--gold-hi);outline-offset:-2px}
+.shot.vuoto .ingr{display:none}
+#lente{position:fixed;inset:0;z-index:50;background:rgba(5,5,6,.95);display:none;align-items:center;justify-content:center;cursor:zoom-out;padding:1.6rem}
+#lente.aperta{display:flex}
+#lente img{max-width:100%;max-height:100%;object-fit:contain;border:1px solid var(--line)}
+.shot .manca{display:none;font-size:.72rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-faint)}
+.shot.vuoto .manca{display:block}
+.shot.vuoto .quadro{background:repeating-linear-gradient(135deg,#0e0e10 0 .7rem,#121214 .7rem 1.4rem)}
+.shot figcaption{padding:1rem 1.1rem 1.1rem}
+.shot figcaption b{display:block;font-family:var(--serif);font-size:1.3rem;font-weight:600;color:var(--ink);line-height:1.15}
+.shot figcaption span{display:block;font-size:.95rem;color:var(--ink-dim);margin-top:.35rem;line-height:1.38}
+
+/* 7 · da dove partiamo */
+.scelte{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.scelta{border:1px solid var(--line);border-top:2px solid var(--gold);background:rgba(237,232,222,.035);padding:1.5rem 1.35rem 1.35rem;display:flex;flex-direction:column}
+.scelta .n{font-family:var(--serif);font-size:1.7rem;color:var(--gold);line-height:1}
+.scelta h3{margin-top:.5rem;font-size:1.42rem}
+.scelta .se{font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-faint);margin-top:1.1rem}
+.scelta .quando{font-family:var(--serif);font-style:italic;font-size:1.2rem;line-height:1.3;color:var(--ink);margin-top:.3rem;min-height:3.2rem}
+.scelta .primo{margin-top:auto;padding-top:.9rem;border-top:1px solid var(--line-soft);font-size:.95rem;color:var(--ink-dim);line-height:1.38;min-height:5.3rem}
+.scelta .primo b{display:block;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:.25rem}
+.chiusa{display:flex;justify-content:space-between;gap:1.5rem;align-items:baseline;flex-wrap:wrap;margin-top:1.6rem;padding-top:1.1rem;border-top:1px solid var(--line-soft)}
+.chiusa p{font-size:1rem;color:var(--ink-dim)}
+.chiusa .posti{font-family:var(--serif);font-size:1.2rem;color:var(--gold)}
+.firma{margin-top:1.4rem;font-size:.72rem;color:var(--ink-faint);letter-spacing:.04em}
+
+@media (max-width:860px){
+  html{scroll-snap-type:none}
+  nav a span{display:none}
+  .due,.pd,.prove,.scelte{grid-template-columns:1fr}
+  .percorso{grid-template-columns:1fr}.freccia{display:none}.asse{grid-column:1}
+  .scala{grid-template-columns:1fr}.gradino.g1,.gradino.g2,.gradino.g3{min-height:0}
+  .sette{grid-template-columns:1fr}.sette:before{display:none}.sette li{text-align:left;padding:0 0 1.2rem}.sette .dot{margin:0}.sette .leak{min-height:0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="marca">Quantum Systems Custom</div>
+    <nav aria-label="Schermi">
+      <a href="#percorso"><b>1</b><span>Percorso</span></a>
+      <a href="#consulenza"><b>2</b><span>Consulenza</span></a>
+      <a href="#formazione"><b>3</b><span>Formazione e Affiancamento</span></a>
+      <a href="#sistemi"><b>4</b><span>Sistemi AI</span></a>
+      <a href="#software"><b>5</b><span>Software</span></a>
+      <a href="#costruiti"><b>6</b><span>Prove</span></a>
+      <a href="#partenza"><b>7</b><span>Partenza</span></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ═══ 1 · IL PERCORSO ═══ -->
+<section id="percorso">
+  <div class="wrap">
+    <div class="eyebrow">Dopo il protocollo</div>
+    <h1>Il protocollo è fatto.<br><span class="gold">Da qui puoi continuare in tre modi.</span></h1>
+    <p class="lede">Scegli quanto lavoro tenere per te.<br>Puoi prendere una strada sola, oppure farle una dopo l&rsquo;altra.</p>
+
+    <div class="percorso" role="group" aria-label="Il percorso: da oggi, con il protocollo completato, a tre strade in ordine. Consulenza, Formazione e Affiancamento, Sviluppo. Da sinistra a destra il lavoro passa da te a noi.">
+      <div class="oggi">
+        <div class="eyebrow">Oggi</div>
+        <b>Protocollo completato</b>
+        <span>Quello che abbiamo installato lavora già.</span>
+      </div>
+      <div class="freccia"></div>
+      <div class="scala">
+        <a class="gradino g1" href="#consulenza">
+          <span class="n">01</span>
+          <h3>Consulenza</h3>
+          <p>Capisci cosa conviene fare, e in che ordine.</p>
+          <span class="lavora">Decidiamo insieme</span>
+        </a>
+        <a class="gradino g2" href="#formazione">
+          <span class="n">02</span>
+          <h3>Formazione e Affiancamento</h3>
+          <p>Il tuo team impara a usare l&rsquo;AI. Noi vi restiamo accanto.</p>
+          <span class="lavora">Lo fa il tuo team</span>
+        </a>
+        <a class="gradino g3" href="#sistemi">
+          <span class="n">03</span>
+          <h3>Sviluppo</h3>
+          <p>Costruiamo noi i sistemi e li accendiamo nella tua azienda.</p>
+          <span class="lavora">Lo facciamo noi</span>
+        </a>
+      </div>
+      <div class="asse"><span>Più lavoro a te</span><i></i><span>Più lavoro a noi</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 2 · CONSULENZA ═══ -->
+<section id="consulenza" class="alt">
+  <div class="wrap">
+    <div class="testa"><span class="eyebrow">01 · Consulenza</span><span class="chi">Decidiamo insieme</span></div>
+    <h2>Sapere cosa fare, <span class="gold">e in che ordine</span></h2>
+    <p class="lede">Si parte dall&rsquo;Analisi: guardiamo come lavora la tua azienda e ti diciamo cosa conviene fare. Anche quando la risposta è «niente».</p>
+
+    <div class="due rep">
+      <dl class="righe">
+        <div class="riga"><dt>Tu</dt><dd>Ci apri processi, numeri e programmi che usi oggi.</dd></div>
+        <div class="riga"><dt>Noi</dt><dd>Misuriamo dove vanno via ore e clienti. Scegliamo le tre mosse che rendono di più.</dd></div>
+        <div class="riga"><dt>Ti resta</dt><dd>Il piano scritto dei prossimi 90 giorni. È tuo: lo realizzi con chi vuoi.</dd></div>
+        <div class="riga esito"><dt>Cosa cambia</dt><dd>Sai cosa fare prima, cosa dopo e cosa mai. Ogni spesa ha un motivo.</dd></div>
+      </dl>
+
+      <div class="report" aria-label="Esempio di report dell'Analisi">
+        <div class="rh"><span>Analisi · esempio</span><span>Azienda di servizi · 10 persone</span></div>
+        <h4>Dove perdi tempo e clienti</h4>
+        <div class="lab">1 · La diagnosi</div>
+        <div class="diag"><p>Tre programmi che non si parlano: 9 ore a settimana a mano. Chiamate perse che nessuno richiama.</p><b>9 h / sett.</b></div>
+        <div class="lab">2 · Le tre opportunità</div>
+        <table>
+          <thead><tr><th>Cosa</th><th>Oggi</th><th>Dopo</th><th>Recuperi</th></tr></thead>
+          <tbody>
+            <tr><td>Chiamate perse</td><td class="bef">nessuno richiama</td><td>richiamate in giornata</td><td class="gain">+ appuntamenti</td></tr>
+            <tr><td>Preventivi</td><td class="bef">40 min l&rsquo;uno</td><td>10 min</td><td class="gain">6 h / sett.</td></tr>
+            <tr><td>Report del lunedì</td><td class="bef">3 h a mano</td><td>automatico</td><td class="gain">3 h / sett.</td></tr>
+          </tbody>
+        </table>
+        <div class="lab">3 · I prossimi 90 giorni</div>
+        <div class="plan"><div><b>Mese 1</b>Chiamate perse richiamate</div><div><b>Mese 2</b>Preventivi guidati</div><div><b>Mese 3</b>Report che arriva da solo</div></div>
+        <p class="stamp">Esempio illustrativo: i numeri veri escono dalla tua Analisi.</p>
+      </div>
+    </div>
+
+    <div class="piede">
+      <p class="parti"><b>Parti da qui se</b>hai più idee che priorità.</p>
+      <p class="nota">L&rsquo;Analisi è un lavoro a pagamento. Te la presentiamo in call, mai per email.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 3 · FORMAZIONE E AFFIANCAMENTO ═══ -->
+<section id="formazione">
+  <div class="wrap">
+    <div class="testa"><span class="eyebrow">02 · Formazione e Affiancamento</span><span class="chi">Lo fa il tuo team</span></div>
+    <h2>Il tuo team impara a usare l&rsquo;AI.<br><span class="gold">Noi vi restiamo accanto.</span></h2>
+    <p class="lede">Sessioni pratiche sui casi veri della tua azienda. Poi vi affianchiamo ogni mese, finché l&rsquo;AI non diventa un&rsquo;abitudine di lavoro.</p>
+
+    <div class="due">
+      <dl class="righe">
+        <div class="riga"><dt>Tu</dt><dd>Porti il team e i compiti di ogni giorno: email, preventivi, documenti.</dd></div>
+        <div class="riga"><dt>Noi</dt><dd>Formiamo ogni ruolo sui suoi compiti. Ogni mese vediamo insieme cosa funziona e cosa correggere.</dd></div>
+        <div class="riga"><dt>Ti resta</dt><dd>Istruzioni pronte per ogni reparto, procedure scritte, regole chiare su dati e privacy.</dd></div>
+        <div class="riga esito"><dt>Cosa cambia</dt><dd>L&rsquo;obiettivo: il team usa l&rsquo;AI ogni giorno, senza aspettare te.</dd></div>
+      </dl>
+
+      <div class="abitudini" role="img" aria-label="Scala a quattro gradini: uso occasionale, istruzioni pronte, procedura scritta, abitudine del reparto. La Formazione porta ai primi tre, l'Affiancamento mensile al quarto.">
+        <div class="tit">Dove arriva ogni reparto</div>
+        <div class="pioli">
+          <div class="piolo p1"><small>1</small>Uso occasionale</div>
+          <div class="piolo p2"><small>2</small>Istruzioni pronte</div>
+          <div class="piolo p3"><small>3</small>Procedura scritta</div>
+          <div class="piolo p4"><small>4</small>Abitudine del reparto</div>
+        </div>
+        <div class="fasce">
+          <div class="fascia f">Formazione</div>
+          <div class="fascia a">Affiancamento</div>
+        </div>
+        <p class="cap">La Formazione dà gli strumenti. L&rsquo;Affiancamento, mese dopo mese, li fa diventare abitudine.</p>
+      </div>
+    </div>
+
+    <div class="piede">
+      <p class="parti"><b>Parti da qui se</b>hai un team e lo vuoi autonomo.</p>
+      <p class="nota">Si lavora sui vostri documenti, non su esempi da corso.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 4 · SVILUPPO · I SISTEMI AI ═══ -->
+<section id="sistemi" class="alt">
+  <div class="wrap">
+    <div class="testa"><span class="eyebrow">03 · Sviluppo · Sistemi AI</span><span class="chi">Lo facciamo noi</span></div>
+    <h2>Quantum Fatturato Nascosto: <span class="gold">cinque sistemi ancora da accendere</span></h2>
+    <p class="lede">Il fatturato si perde in sette punti, lungo la strada che fa ogni cliente. Due li copre già il protocollo. Gli altri cinque si accendono da qui.</p>
+
+    <ol class="sette" aria-label="I sette punti: i primi due sono già attivi con il protocollo, gli altri cinque sono da accendere.">
+      <li class="attivo"><div class="dot">1</div><div class="st">Pubblicità</div>
+        <p class="leak">Chi clicca riceve subito una risposta.</p>
+        <div class="sys">Ads + Follow&#8209;up AI</div><span class="stato">Già attivo</span></li>
+      <li class="attivo"><div class="dot">2</div><div class="st">Sito</div>
+        <p class="leak">Il sito risponde e raccoglie i contatti.</p>
+        <div class="sys">Sito AI</div><span class="stato">Già attivo</span></li>
+      <li><div class="dot">3</div><div class="st">Primo contatto</div>
+        <p class="leak">Chi non prenota subito, poi non lo cerca nessuno.</p>
+        <div class="sys">Follow&#8209;up Lead dal Sito<small>Lo segue fino all&rsquo;appuntamento</small></div><span class="stato">Da accendere</span></li>
+      <li><div class="dot">4</div><div class="st">Telefono</div>
+        <p class="leak">Chiamate perse quando siete impegnati.</p>
+        <div class="sys">Receptionist AI<small>Risponde, informa e fissa gli appuntamenti</small></div><span class="stato">Da accendere</span></li>
+      <li><div class="dot">5</div><div class="st">Vendita</div>
+        <p class="leak">Le call si chiudono a sensazione.</p>
+        <div class="sys">Coach Vendite AI<small>Dice cosa correggere nella prossima call</small></div><span class="stato">Da accendere</span></li>
+      <li><div class="dot">6</div><div class="st">Dopo l&rsquo;acquisto</div>
+        <p class="leak">Il cliente contento non lo dice a nessuno.</p>
+        <div class="sys">Recensioni &amp; Passaparola<small>Chiede la recensione al momento giusto</small></div><span class="stato">Da accendere</span></li>
+      <li><div class="dot">7</div><div class="st">Mesi dopo</div>
+        <p class="leak">Il cliente resta fermo in rubrica.</p>
+        <div class="sys">Riattivazione Database<small>Lo ricontatta con il messaggio giusto</small></div><span class="stato">Da accendere</span></li>
+    </ol>
+
+    <div class="sette-nota">
+      <p>Non serve accenderli tutti insieme. Si parte dal punto in cui oggi perdi di più. I costi d&rsquo;uso (telefonia, messaggi WhatsApp, pubblicità) li paghi direttamente ai fornitori.</p>
+      <p class="parti"><b>Parti da qui se</b>sai già dove perdi.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 5 · SVILUPPO · SOFTWARE SU MISURA ═══ -->
+<section id="software">
+  <div class="wrap">
+    <div class="testa"><span class="eyebrow">03 · Sviluppo · Software su misura</span><span class="chi">Lo facciamo noi</span></div>
+    <h2>Quando serve <span class="gold">un software tutto tuo</span></h2>
+    <p class="lede">Quando i programmi pronti ti obbligano a lavorare a modo loro, costruiamo un sistema su come lavori tu. Prima lo progettiamo, poi lo costruiamo.</p>
+
+    <div class="due sw">
+      <dl class="righe">
+        <div class="riga"><dt>Tu</dt><dd>Ci mostri come lavorate davvero. Poi controlli e approvi ogni passo.</dd></div>
+        <div class="riga"><dt>Noi</dt><dd>Lo progettiamo, lo costruiamo e lo colleghiamo ai programmi che usi già. Il primo anno di assistenza è compreso.</dd></div>
+        <div class="riga"><dt>Ti resta</dt><dd>Un sistema tuo. Spazi e dati sono intestati a te, e restano tuoi anche se cambi fornitore.</dd></div>
+        <div class="riga esito"><dt>Cosa cambia</dt><dd>Il lavoro ripetitivo lo fa il sistema. A te arriva solo ciò che chiede una decisione.</dd></div>
+      </dl>
+
+      <div class="pd">
+        <div class="box"><span class="eyebrow" style="color:var(--ink-faint)">Oggi</span>
+          <svg viewBox="0 0 360 204" role="img" aria-label="Oggi: sei programmi scollegati con persone che ricopiano i dati">
+            <g font-family="Helvetica,Arial" font-size="16.5" fill="#B4AD9F" text-anchor="middle">
+              <rect x="8" y="22" width="104" height="38" fill="none" stroke="#7C766B"/><text x="60" y="47">Gestionale</text>
+              <rect x="248" y="22" width="104" height="38" fill="none" stroke="#7C766B"/><text x="300" y="47">Fatture</text>
+              <rect x="128" y="4" width="104" height="38" fill="none" stroke="#7C766B"/><text x="180" y="29">Excel</text>
+              <rect x="8" y="144" width="104" height="38" fill="none" stroke="#7C766B"/><text x="60" y="169">Magazzino</text>
+              <rect x="248" y="144" width="104" height="38" fill="none" stroke="#7C766B"/><text x="300" y="169">Email</text>
+              <rect x="128" y="162" width="104" height="38" fill="none" stroke="#7C766B"/><text x="180" y="187">Agenda</text>
+            </g>
+            <g fill="none" stroke="#7C766B" stroke-dasharray="4 5">
+              <path d="M112 54 L160 94 M248 54 L200 94 M180 42 V84 M112 152 L160 112 M248 152 L200 112 M180 162 V122"/>
+            </g>
+            <g fill="#C6A15B"><circle cx="165" cy="97" r="7"/><circle cx="195" cy="97" r="7"/><circle cx="180" cy="113" r="7"/></g>
+          </svg>
+          <p class="cap">Persone che fanno da ponte fra programmi che non si parlano.</p></div>
+        <div class="box after"><span class="eyebrow">Dopo</span>
+          <svg viewBox="0 0 360 204" role="img" aria-label="Dopo: un sistema unico al centro collegato a tutto">
+            <g stroke="#C6A15B" stroke-width="1.4"><path d="M180 102 L60 41 M180 102 L300 41 M180 102 L180 23 M180 102 L60 163 M180 102 L300 163 M180 102 L180 181"/></g>
+            <g font-family="Helvetica,Arial" font-size="16.5" fill="#EDE8DE" text-anchor="middle">
+              <rect x="8" y="22" width="104" height="38" fill="#0B0B0C" stroke="#8A6A32"/><text x="60" y="47">Vendite</text>
+              <rect x="248" y="22" width="104" height="38" fill="#0B0B0C" stroke="#8A6A32"/><text x="300" y="47">Clienti</text>
+              <rect x="128" y="4" width="104" height="38" fill="#0B0B0C" stroke="#8A6A32"/><text x="180" y="29">Numeri</text>
+              <rect x="8" y="144" width="104" height="38" fill="#0B0B0C" stroke="#8A6A32"/><text x="60" y="169">Messaggi</text>
+              <rect x="248" y="144" width="104" height="38" fill="#0B0B0C" stroke="#8A6A32"/><text x="300" y="169">Pratiche</text>
+              <rect x="128" y="162" width="104" height="38" fill="#0B0B0C" stroke="#8A6A32"/><text x="180" y="187">Agenda</text>
+            </g>
+            <rect x="100" y="78" width="160" height="48" fill="#C6A15B"/>
+            <text x="180" y="108" text-anchor="middle" font-family="Helvetica,Arial" font-size="15.5" font-weight="700" fill="#0B0B0C">IL TUO SISTEMA</text>
+          </svg>
+          <p class="cap">Un sistema solo, costruito su come lavori tu.</p></div>
+      </div>
+    </div>
+
+    <div class="piede">
+      <p class="parti"><b>Parti da qui se</b>sai già cosa ti serve e non vuoi costruirlo tu.</p>
+      <p class="nota">Primo passo: la Progettazione, un lavoro a pagamento.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 6 · GIÀ COSTRUITI ═══
+     Le tre schermate vanno in ../assets/prove/ con questi nomi:
+     quantum-closing.png · jarvis.png · software-email.png
+     Finché un file manca, al suo posto si vede una cornice vuota. -->
+<section id="costruiti" class="alt">
+  <div class="wrap">
+    <div class="eyebrow">La prova</div>
+    <h2>Sistemi su misura <span class="gold">che esistono già</span></h2>
+    <p class="lede">Li abbiamo progettati e costruiti noi.</p>
+
+    <div class="prove">
+      <figure class="shot">
+        <div class="quadro"><button class="ingr" type="button" aria-label="Ingrandisci: Schermata del Quantum Closing System"><img src="../assets/prove/quantum-closing.png" alt="Schermata del Quantum Closing System" onerror="this.closest('figure').classList.add('vuoto')"></button><span class="manca">Schermata in arrivo</span></div>
+        <figcaption><b>Quantum Closing System</b><span>Il software dei nostri venditori.</span></figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="quadro"><button class="ingr" type="button" aria-label="Ingrandisci: Schermata di Jarvis"><img src="../assets/prove/jarvis.png" alt="Schermata di Jarvis" onerror="this.closest('figure').classList.add('vuoto')"></button><span class="manca">Schermata in arrivo</span></div>
+        <figcaption><b>Jarvis</b><span>Il nostro assistente interno.</span></figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="quadro"><button class="ingr" type="button" aria-label="Ingrandisci: Schermata del software per le email"><img src="../assets/prove/software-email.png" alt="Schermata del software per le email" onerror="this.closest('figure').classList.add('vuoto')"></button><span class="manca">Schermata in arrivo</span></div>
+        <figcaption><b>Software per le email</b><span>Costruito su misura per un&rsquo;azienda cliente.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 7 · DA DOVE PARTIAMO ═══ -->
+<section id="partenza">
+  <div class="wrap">
+    <div class="eyebrow">Il prossimo passo</div>
+    <h2>Da dove <span class="gold">partiamo?</span></h2>
+
+    <div class="scelte">
+      <div class="scelta">
+        <span class="n">01</span><h3>Consulenza</h3>
+        <div class="se">Parti da qui se</div>
+        <p class="quando">hai più idee che priorità.</p>
+        <p class="primo"><b>Primo passo</b>L&rsquo;Analisi.</p>
+      </div>
+      <div class="scelta">
+        <span class="n">02</span><h3>Formazione e Affiancamento</h3>
+        <div class="se">Parti da qui se</div>
+        <p class="quando">hai un team e lo vuoi autonomo.</p>
+        <p class="primo"><b>Primo passo</b>Il primo incontro con il team.</p>
+      </div>
+      <div class="scelta">
+        <span class="n">03</span><h3>Sviluppo</h3>
+        <div class="se">Parti da qui se</div>
+        <p class="quando">sai già cosa ti serve e non vuoi costruirlo tu.</p>
+        <p class="primo"><b>Primo passo</b>Il primo sistema da accendere, o la Progettazione del tuo software.</p>
+      </div>
+    </div>
+
+    <div class="chiusa">
+      <p>Puoi fermarti dopo l&rsquo;Analisi e dopo la Progettazione: quello che hai in mano resta tuo.</p>
+      <p class="posti">Apriamo due posti nuovi al mese.</p>
+    </div>
+    <p class="firma">Marketing Genius · Quantum Systems Custom · Gli esempi di calcolo sono esempi, non perizie.</p>
+  </div>
+</section>
+
+</main>
+
+<div id="lente" role="dialog" aria-modal="true" aria-label="Schermata ingrandita" tabindex="-1"><img alt=""></div>
+
+<script>
+/* Menu: evidenzia lo schermo in vista. Tasti: 1-7 saltano allo schermo; frecce, PagGiù/PagSu e spazio vanno avanti e indietro; clic su una schermata la ingrandisce, Esc la chiude. */
+(function(){
+  var secs=[].slice.call(document.querySelectorAll('main section'));
+  var links=[].slice.call(document.querySelectorAll('nav a'));
+  var cur=0;
+  function segna(i){cur=i;links.forEach(function(a,k){a.classList.toggle('on',k===i);if(k===i){a.setAttribute('aria-current','true');}else{a.removeAttribute('aria-current');}});}
+  function vai(i){if(i<0||i>=secs.length)return;secs[i].scrollIntoView({behavior:'smooth',block:'start'});}
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)segna(secs.indexOf(e.target));});},{rootMargin:'-45% 0px -45% 0px'});
+    secs.forEach(function(s){io.observe(s);});
+  }
+  segna(0);
+  var lente=document.getElementById('lente');
+  function chiudi(){lente.classList.remove('aperta');}
+  [].forEach.call(document.querySelectorAll('.shot .ingr'),function(b){b.addEventListener('click',function(){
+    var im=b.querySelector('img');lente.querySelector('img').src=im.src;lente.querySelector('img').alt=im.alt;lente.classList.add('aperta');lente.focus();});});
+  lente.addEventListener('click',chiudi);
+  function entra(){var s=secs[cur];return window.innerWidth>860&&s&&s.scrollHeight<=window.innerHeight+2;}
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){chiudi();return;}
+    if(e.metaKey||e.ctrlKey||e.altKey)return;
+    if(lente.classList.contains('aperta'))return;
+    var n=parseInt(e.key,10);
+    if(n>=1&&n<=secs.length){e.preventDefault();vai(n-1);return;}
+    var avanti=e.key==='ArrowRight'||((e.key==='ArrowDown'||e.key==='PageDown'||(e.key===' '&&!e.shiftKey))&&entra());
+    var indietro=e.key==='ArrowLeft'||((e.key==='ArrowUp'||e.key==='PageUp'||(e.key===' '&&e.shiftKey))&&entra());
+    if(avanti){e.preventDefault();vai(cur+1);}
+    else if(indietro){e.preventDefault();vai(cur-1);}
+  });
+})();
+</script>
+</body>
+</html>
